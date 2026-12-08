@@ -11,9 +11,3 @@ venv/
 
 # Environment & Secrets
 .env
-
-# Local SQLite database & generated artifacts
-instance/
-dataset/embeddings/
-dataset/processed/
-dataset/raw_pdfs/*.pdf

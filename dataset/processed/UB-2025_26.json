@@ -1,0 +1,3838 @@
+{
+  "speech_id": "UB-2025_26",
+  "budget_year": "2025-26",
+  "source_pdf": "bs2025_26.pdf",
+  "total_pages": 60,
+  "paragraph_count": 452,
+  "paragraphs": [
+    {
+      "paragraph_number": "Unnumbered-1",
+      "page_number": 5,
+      "paragraph_text": "February 1, 2025",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-2",
+      "page_number": 5,
+      "paragraph_text": "Hon’ble Speaker,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-3",
+      "page_number": 5,
+      "paragraph_text": "I present the Budget for 2025-26.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 5,
+      "paragraph_text": "This Budget continues our Government’s efforts to: a) accelerate growth, b) secure inclusive development, c) invigorate private sector investments, d) uplift household sentiments, and e) enhance spending power of India’s rising middle class.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 5,
+      "paragraph_text": "Together, we embark on a journey to unlock our nation’s tremendous potential for greater prosperity and global positioning under the leadership of Hon’ble Prime Minister Shri Narendra Modi.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 5,
+      "paragraph_text": "As we complete the first quarter of the 21st century, continuing geopolitical headwinds suggest lower global economic growth over the medium term. However, our aspiration for a Viksit Bharat inspires us, and the transformative work we have done during our Government’s first two terms guides us, to march forward resolutely.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "4",
+      "page_number": 5,
+      "paragraph_text": "Our economy is the fastest-growing among all major global economies. Our development track record of the past 10 years and structural reforms have drawn global attention. Confidence in India’s capability and potential has only grown in this period. We see the next five years as a unique opportunity to realize ‘Sabka Vikas’, stimulating balanced growth of all regions.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "5",
+      "page_number": 6,
+      "paragraph_text": "The great Telugu poet and playwright Gurajada Appa Rao had said, ‘Desamante Matti Kaadoi, Desamante Manushuloi’; meaning, ‘A country is not just its soil, a country is its people.’ In line with this, for us, Viksit Bharat, encompasses: a) zero-poverty; b) hundred per cent good quality school education; c) access to high-quality, affordable, and comprehensive healthcare; d) hundred per cent skilled labour with meaningful employment; e) seventy per cent women in economic activities; and f) farmers making our country the ‘food basket of the world’.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-4",
+      "page_number": 6,
+      "paragraph_text": "areas focusing on Garib, Youth, Annadata and Nari.",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-5",
+      "page_number": 6,
+      "paragraph_text": "1) Spurring Agricultural Growth and Productivity;",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-6",
+      "page_number": 6,
+      "paragraph_text": "2) Building Rural Prosperity and Resilience;",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-7",
+      "page_number": 6,
+      "paragraph_text": "3) Taking Everyone Together on an Inclusive Growth path;",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-8",
+      "page_number": 6,
+      "paragraph_text": "4) Boosting Manufacturing and Furthering Make in India;",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-9",
+      "page_number": 6,
+      "paragraph_text": "5) Supporting MSMEs;",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-10",
+      "page_number": 6,
+      "paragraph_text": "6) Enabling Employment-led Development;",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-11",
+      "page_number": 6,
+      "paragraph_text": "7) Investing in people, economy and innovation;",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-12",
+      "page_number": 6,
+      "paragraph_text": "8) Securing Energy Supplies;",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-13",
+      "page_number": 6,
+      "paragraph_text": "9) Promoting Exports; and",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-14",
+      "page_number": 6,
+      "paragraph_text": "10) Nurturing Innovation.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "7",
+      "page_number": 6,
+      "paragraph_text": "For this journey of development, a) Our four powerful engines are: Agriculture, MSME, Investment, and",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-15",
+      "page_number": 6,
+      "paragraph_text": "b) The fuel: our Reforms",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-16",
+      "page_number": 6,
+      "paragraph_text": "c) Our guiding spirit: Inclusivity",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-17",
+      "page_number": 6,
+      "paragraph_text": "d) And the destination: Viksit Bharat",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "8",
+      "page_number": 7,
+      "paragraph_text": "This Budget aims to initiate transformative reforms across six domains. During the next five years, these will augment our growth potential and global competitiveness. The domains are: 1) Taxation; 2) Power Sector; 3) Urban Development; 4) Mining; 5) Financial Sector; and 6) Regulatory Reforms. Agriculture as the 1st Engine",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "9",
+      "page_number": 7,
+      "paragraph_text": "Now I move to specific proposals, beginning with ‘Agriculture as the 1st Engine’.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-18",
+      "page_number": 7,
+      "paragraph_text": "Government will undertake a ‘Prime Minister Dhan-Dhaanya Krishi Yojana’ in partnership with states. Through the convergence of existing schemes and specialized measures, the programme will cover 100 districts with low productivity, moderate crop intensity and below-average credit parameters. It aims to (1) enhance agricultural productivity, (2) adopt crop diversification and sustainable agriculture practices, (3) augment post-harvest storage at the panchayat and block level, (4) improve irrigation facilities, and (5) facilitate availability of long-term and short-term credit. This programme is likely to help 1.7 crore farmers.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [
+        "1.7 crore"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "11",
+      "page_number": 7,
+      "paragraph_text": "A comprehensive multi-sectoral ‘Rural Prosperity and Resilience’ programme will be launched in partnership with states. This will address underemployment in agriculture through skilling, investment, technology, and invigorating the rural economy. The goal is to generate ample opportunities in rural areas so that migration is an option, but not a necessity.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "12",
+      "page_number": 7,
+      "paragraph_text": "The programme will focus on rural women, young farmers, rural youth, marginal and small farmers, and landless families. Details are in Annexure A.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-19",
+      "page_number": 8,
+      "paragraph_text": "appropriate technical and financial assistance will be sought from multilateral development banks. In Phase-1, 100 developing agri-districts will be covered.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-20",
+      "page_number": 8,
+      "paragraph_text": "Oilseed for achieving atmanirbhrata in edible oils. Our farmers have the capability to grow enough for our needs and more.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "15",
+      "page_number": 8,
+      "paragraph_text": "Ten years ago, we made concerted efforts and succeeded in achieving near self-sufficiency in pulses. Farmers responded to the need by increasing the cultivated area by 50 per cent and Government arranged for procurement and remunerative prices. Since then, with rising incomes and better affordability, our consumption of pulses has increased significantly.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [
+        "50 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "16",
+      "page_number": 8,
+      "paragraph_text": "Our Government will now launch a 6-year “Mission for Aatmanirbharta in Pulses” with a special focus on Tur, Urad and Masoor. Details are in",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-21",
+      "page_number": 8,
+      "paragraph_text": "3 pulses, as much as offered during the next 4 years from farmers who register with these agencies and enter into agreements.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "17",
+      "page_number": 8,
+      "paragraph_text": "It is encouraging that our people are increasingly becoming aware of their nutritional needs. It is a sign of a society becoming healthier. With rising income levels, the consumption of vegetables, fruits and shree-anna is increasing significantly. A comprehensive programme to promote production, efficient supplies, processing, and remunerative prices for farmers will be launched in partnership with states. Appropriate institutional mechanisms for implementation and participation of farmer producer organizations and cooperatives will be set up.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "18",
+      "page_number": 8,
+      "paragraph_text": "For this, there is a special opportunity for the people of Bihar. A Makhana Board will be established in the state to improve production, processing, value addition, and marketing of makhana. The people engaged in these activities will be organized into FPOs. The Board will provide handholding and training support to makhana farmers and will also work to ensure they receive the benefits of all relevant Government schemes.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "19",
+      "page_number": 9,
+      "paragraph_text": "A National Mission on High Yielding Seeds will be launched, aimed at (1) strengthening the research ecosystem, (2) targeted development and propagation of seeds with high yield, pest resistance and climate resilience, and",
+      "topic": "Environment & Green Growth",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 9,
+      "paragraph_text": "commercial availability of more than 100 seed varieties released since July 2024.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "20",
+      "page_number": 9,
+      "paragraph_text": "India ranks second-largest globally in fish production and aquaculture. Seafood exports are valued at ` 60 thousand crore. To unlock the untapped potential of the marine sector, our Government will bring in an enabling framework for sustainable harnessing of fisheries from Indian Exclusive Economic Zone and High Seas, with a special focus on the Andaman & Nicobar and Lakshadweep Islands.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "21",
+      "page_number": 9,
+      "paragraph_text": "For the benefit of lakhs of cotton growing farmers, I am pleased to announce a ‘Mission for Cotton Productivity’. This 5-year mission will facilitate significant improvements in productivity and sustainability of cotton farming, and promote extra-long staple cotton varieties. The best of science & technology support will be provided to farmers. Aligned with our integrated 5F vision for the textile sector, this will help in increasing incomes of the farmers, and ensure a steady supply of quality cotton for rejuvenating India’s traditional textile sector.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "22",
+      "page_number": 9,
+      "paragraph_text": "Kisan Credit Cards (KCC) facilitate short term loans for 7.7 crore farmers, fishermen, and dairy farmers. The loan limit under the Modified Interest Subvention Scheme will be enhanced from ` 3 lakh to 5 lakh for loans taken through the KCC.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [
+        "7.7 crore",
+        "3 lakh",
+        "5 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-22",
+      "page_number": 9,
+      "paragraph_text": "three dormant urea plants in the Eastern region. To further augment urea supply, a plant with annual capacity of 12.7 lakh metric tons will be set up at Namrup, Assam.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "12.7 lakh"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "24",
+      "page_number": 9,
+      "paragraph_text": "India Post with 1.5 lakh rural post offices, complemented by the India Post Payment Bank and a vast network of 2.4 lakh Dak Sevaks, will be repositioned to act as a catalyst for the rural economy. Details are at Annexure C.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [
+        "1.5 lakh",
+        "2.4 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "25",
+      "page_number": 10,
+      "paragraph_text": "India Post will also be transformed as a large public logistics organization. This will meet the rising needs of Viswakarmas, new entrepreneurs, women, self-help groups, MSMEs, and large business organizations.",
+      "topic": "Railways & Transport",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "26",
+      "page_number": 10,
+      "paragraph_text": "Our Government will provide support to NCDC for its lending operations for the cooperative sector. MSMEs as the 2nd engine",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "27",
+      "page_number": 10,
+      "paragraph_text": "Now, I move to MSMEs as the 2nd engine, which encompasses manufacturing and services with a focus on MSMEs numbering 5.7 crore.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "5.7 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "28",
+      "page_number": 10,
+      "paragraph_text": "Currently, over 1 crore registered MSMEs, employing 7.5 crore people, and generating 36 per cent of our manufacturing, have come together to position India as a global manufacturing hub. With their quality products, these MSMEs are responsible for 45 per cent of our exports. To help them achieve higher efficiencies of scale, technological upgradation and better access to capital, the investment and turnover limits for classification of all MSMEs will be enhanced to 2.5 and 2 times respectively. This will give them the confidence to grow and generate employment for our youth. The details are in Annexure D.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "1 crore",
+        "7.5 crore",
+        "36 per cent",
+        "45 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "29",
+      "page_number": 10,
+      "paragraph_text": "To improve access to credit, the credit guarantee cover will be enhanced: a) For Micro and Small Enterprises, from ` 5 crore to 10 crore, leading to additional credit of ` 1.5 lakh crore in the next 5 years; b) For Startups, from ` 10 crore to 20 crore, with the guarantee fee being moderated to 1 per cent for loans in 27 focus sectors important for Atmanirbhar Bharat; and c) For well-run exporter MSMEs, for term loans up to ` 20 crore.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "5 crore",
+        "10 crore",
+        "1.5 lakh crore",
+        "20 crore",
+        "1 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "30",
+      "page_number": 10,
+      "paragraph_text": "We will introduce customized Credit Cards with a ` 5 lakh limit for micro enterprises registered on Udyam portal. In the first year, 10 lakh such cards will be issued.",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [
+        "5 lakh",
+        "10 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-23",
+      "page_number": 11,
+      "paragraph_text": "commitments of more than ` 91,000 crore. These are supported by the Fund of Funds set up with a Government contribution of ` 10,000 crore. Now, a new Fund of Funds, with expanded scope and a fresh contribution of another",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "91,000 crore",
+        "10,000 crore"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-24",
+      "page_number": 11,
+      "paragraph_text": "` 10,000 crore will be set up.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "10,000 crore"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "32",
+      "page_number": 11,
+      "paragraph_text": "A new scheme will be launched for 5 lakh women, Scheduled Castes and Scheduled Tribes first-time entrepreneurs. This will provide term loans up to ` 2 crore during the next 5 years. The scheme will incorporate lessons from the successful Stand-Up India scheme. Online capacity building for entrepreneurship and managerial skills will also be organized.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "5 lakh",
+        "2 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-25",
+      "page_number": 11,
+      "paragraph_text": "labour-intensive sectors, our Government will undertake specific policy and facilitation measures.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "34",
+      "page_number": 11,
+      "paragraph_text": "To enhance the productivity, quality and competitiveness of India’s footwear and leather sector, a focus product scheme will be implemented. The scheme will support design capacity, component manufacturing, and machinery required for production of non-leather quality footwear, besides the support for leather footwear and products. The scheme is expected to facilitate employment for 22 lakh persons, generate turnover of ` 4 lakh crore and exports of over ` 1.1 lakh crore.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "22 lakh",
+        "4 lakh crore",
+        "1.1 lakh crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "35",
+      "page_number": 11,
+      "paragraph_text": "Building on the National Action Plan for Toys, we will implement a scheme to make India a global hub for toys. The scheme will focus on development of clusters, skills, and a manufacturing ecosystem that will create high-quality, unique, innovative, and sustainable toys that will represent the 'Made in India' brand.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "36",
+      "page_number": 11,
+      "paragraph_text": "In line with our commitment towards ‘Purvodaya’, we will establish a",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-26",
+      "page_number": 11,
+      "paragraph_text": "Bihar. The institute will provide a strong fillip to food processing activities in",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-27",
+      "page_number": 12,
+      "paragraph_text": "the entire Eastern region. This will result in (1) enhanced income for the farmers through value addition to their produce, and (2) skilling, entrepreneurship and employment opportunities for the youth.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-28",
+      "page_number": 12,
+      "paragraph_text": "Manufacturing Mission - Furthering “Make in India”",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-29",
+      "page_number": 12,
+      "paragraph_text": "small, medium and large industries for furthering “Make in India” by providing policy support, execution roadmaps, governance and monitoring framework for central ministries and states. Details are in Annexure E.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-30",
+      "page_number": 12,
+      "paragraph_text": "will also support Clean Tech manufacturing. This will aim to improve domestic value addition and build our ecosystem for solar PV cells, EV batteries, motors and controllers, electrolyzers, wind turbines, very high voltage transmission equipment and grid scale batteries.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-31",
+      "page_number": 12,
+      "paragraph_text": "Investment as the 3rd engine",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "39",
+      "page_number": 12,
+      "paragraph_text": "Now, I move to Investment as the 3rd engine, which encompasses investing in people, investing in the economy and investing in innovation. A.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-32",
+      "page_number": 12,
+      "paragraph_text": "Saksham Anganwadi and Poshan 2.0",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "40",
+      "page_number": 12,
+      "paragraph_text": "The Saksham Anganwadi and Poshan 2.0 programme provides nutritional support to more than 8 crore children, 1 crore pregnant women and lactating mothers all over the country, and about 20 lakh adolescent girls in aspirational districts and the north-east region. The cost norms for the nutritional support will be enhanced appropriately.",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [
+        "8 crore",
+        "1 crore",
+        "20 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "41",
+      "page_number": 12,
+      "paragraph_text": "Fifty thousand Atal Tinkering Labs will be set up in Government schools in next 5 years to cultivate the spirit of curiosity and innovation, and foster a scientific temper among young minds.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-33",
+      "page_number": 12,
+      "paragraph_text": "schools and primary health centres in rural areas under the Bharatnet project.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-34",
+      "page_number": 13,
+      "paragraph_text": "provide digital-form Indian language books for school and higher education. This aims to help students understand their subjects better.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "44",
+      "page_number": 13,
+      "paragraph_text": "Building on the initiative announced in the July 2024 Budget, five National Centres of Excellence for skilling will be set up with global expertise and partnerships to equip our youth with the skills required for “Make for India, Make for the World” manufacturing. The partnerships will cover curriculum design, training of trainers, a skills certification framework, and periodic reviews.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "45",
+      "page_number": 13,
+      "paragraph_text": "Total number of students in 23 IITs has increased 100 per cent from 65,000 to 1.35 lakh in the past 10 years. Additional infrastructure will be created in the 5 IITs started after 2014 to facilitate education for 6,500 more students. Hostel and other infrastructure capacity at IIT, Patna will also be expanded.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [
+        "100 per cent",
+        "1.35 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "46",
+      "page_number": 13,
+      "paragraph_text": "I had announced three Centres of Excellence in Artificial Intelligence for agriculture, health, and sustainable cities in 2023. Now a Centre of Excellence in Artificial Intelligence for education will be set up with a total outlay of ` 500 crore.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [
+        "500 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "47",
+      "page_number": 13,
+      "paragraph_text": "Our Government has added almost 1.1 lakh UG and PG medical education seats in ten years, an increase of 130 per cent. In the next year, 10,000 additional seats will be added in medical colleges and hospitals, towards the goal of adding 75,000 seats in the next 5 years.",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [
+        "1.1 lakh",
+        "130 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "48",
+      "page_number": 13,
+      "paragraph_text": "Our Government will facilitate setting up of Day Care Cancer Centres in all district hospitals in the next 3 years. 200 Centres will be established in 2025-26.",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [
+        "rs. 200"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "49",
+      "page_number": 14,
+      "paragraph_text": "Our Government has been giving priority to assisting urban poor and vulnerable groups. A scheme for socio-economic upliftment of urban workers will be implemented to help them improve their incomes, have sustainable livelihoods and a better quality of life.",
+      "topic": "Urban Development & Housing",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "50",
+      "page_number": 14,
+      "paragraph_text": "PM SVANidhi scheme has benefitted more than 68 lakh street vendors giving them respite from high-interest informal sector loans. Building on this success, the scheme will be revamped with enhanced loans from banks, UPI linked credit cards with ` 30,000 limit, and capacity building support.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [
+        "68 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "51",
+      "page_number": 14,
+      "paragraph_text": "Gig workers of online platforms provide great dynamism to the newage services economy. Recognising their contribution, our Government will arrange for their identity cards and registration on the e-Shram portal. They will be provided healthcare under PM Jan Arogya Yojana. This measure is likely to assist nearly 1 crore gig-workers. B.",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [
+        "1 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "52",
+      "page_number": 14,
+      "paragraph_text": "Each infrastructure-related ministry will come up with a 3-year pipeline of projects that can be implemented in PPP mode. States will also be encouraged to do so and can seek support from the IIPDF (India Infrastructure Project Development Fund) scheme to prepare PPP proposals.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "53",
+      "page_number": 14,
+      "paragraph_text": "An outlay of ` 1.5 lakh crore is proposed for the 50-year interest free loans to states for capital expenditure and incentives for reforms. Asset Monetization Plan 2025-30",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [
+        "1.5 lakh crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "54",
+      "page_number": 14,
+      "paragraph_text": "Building on the success of the first Asset Monetization Plan announced in 2021, the second Plan for 2025-30 will be launched to plough back capital of ` 10 lakh crore in new projects. Regulatory and fiscal measures will be finetuned to support the Plan.",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [
+        "10 lakh crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "55",
+      "page_number": 14,
+      "paragraph_text": "Since 2019, 15 crore households representing 80 per cent of India’s rural population have been provided access to potable tap water connections. To achieve 100 per cent coverage, I am pleased to announce the extension of the Mission until 2028 with an enhanced total outlay.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [
+        "15 crore",
+        "80 per cent",
+        "100 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "56",
+      "page_number": 15,
+      "paragraph_text": "The Mission’s focus will be on the quality of infrastructure and O&M of rural piped water supply schemes through “Jan Bhagidhari”. Separate MoUs will be signed with states/UTs, to ensure sustainability and citizen-centric water service delivery.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "57",
+      "page_number": 15,
+      "paragraph_text": "Building on the July Budget proposals, urban sector reforms related to governance, municipal services, urban land, and planning will be incentivized.",
+      "topic": "Urban Development & Housing",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "58",
+      "page_number": 15,
+      "paragraph_text": "The Government will set up an Urban Challenge Fund of ` 1 lakh crore to implement the proposals for ‘Cities as Growth Hubs’, ‘Creative Redevelopment of Cities’ and ‘Water and Sanitation’ announced in the July Budget.",
+      "topic": "Urban Development & Housing",
+      "exact_figures": [
+        "1 lakh crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "59",
+      "page_number": 15,
+      "paragraph_text": "This fund will finance up to 25 per cent of the cost of bankable projects with a stipulation that at least 50 per cent of the cost is funded from bonds, bank loans, and PPPs. An allocation of ` 10,000 crore is proposed for 2025-26.",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [
+        "25 per cent",
+        "50 per cent",
+        "10,000 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-35",
+      "page_number": 15,
+      "paragraph_text": "intra-state transmission capacity by states. This will improve financial health and capacity of electricity companies. Additional borrowing of 0.5 per cent of GSDP will be allowed to states, contingent on these reforms.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [
+        "0.5 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "61",
+      "page_number": 15,
+      "paragraph_text": "Development of at least 100 GW of nuclear energy by 2047 is essential for our energy transition efforts. For an active partnership with the private sector towards this goal, amendments to the Atomic Energy Act and the Civil Liability for Nuclear Damage Act will be taken up.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [
+        "100 GW"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "62",
+      "page_number": 15,
+      "paragraph_text": "A Nuclear Energy Mission for research & development of Small Modular Reactors (SMR) with an outlay of ` 20,000 crore will be set up. At least 5 indigenously developed SMRs will be operationalized by 2033.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [
+        "20,000 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-36",
+      "page_number": 16,
+      "paragraph_text": "address cost disadvantages. This will also include Credit Notes for shipbreaking in Indian yards to promote the circular economy.",
+      "topic": "Environment & Green Growth",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "64",
+      "page_number": 16,
+      "paragraph_text": "Large ships above a specified size will be included in the infrastructure harmonized master list (HML).",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-37",
+      "page_number": 16,
+      "paragraph_text": "and capacity of ships. This will include additional infrastructure facilities, skilling and technology to develop the entire ecosystem.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-38",
+      "page_number": 16,
+      "paragraph_text": "Development Fund with a corpus of ` 25,000 crore will be set up. This will be for distributed support and promoting competition. This will have up to 49 per cent contribution by the Government, and the balance will be mobilized from ports and private sector.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "25,000 crore",
+        "49 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "67",
+      "page_number": 16,
+      "paragraph_text": "UDAN has enabled 1.5 crore middle-class people to meet their aspirations for speedier travel. The scheme has connected 88 airports and operationalized 619 routes. Inspired by that success, a modified UDAN scheme will be launched to enhance regional connectivity to 120 new destinations and carry 4 crore passengers in the next 10 years. The scheme will also support helipads and smaller airports in hilly, aspirational, and North East region districts.",
+      "topic": "Railways & Transport",
+      "exact_figures": [
+        "1.5 crore",
+        "4 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "68",
+      "page_number": 16,
+      "paragraph_text": "Greenfield airports will be facilitated in Bihar to meet the future needs of the State. These will be in addition to the expansion of the capacity of Patna airport and a brownfield airport at Bihta.",
+      "topic": "Railways & Transport",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "69",
+      "page_number": 16,
+      "paragraph_text": "Financial support will be provided for the Western Koshi Canal ERM Project benefitting a large number of farmers cultivating over 50,000 hectares of land in the Mithilanchal region of Bihar.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-39",
+      "page_number": 17,
+      "paragraph_text": "encouraged through sharing of best practices and institution of a State Mining Index.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "71",
+      "page_number": 17,
+      "paragraph_text": "A policy for recovery of critical minerals from tailings will be brought out. SWAMIH Fund 2",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-40",
+      "page_number": 17,
+      "paragraph_text": "(SWAMIH) fifty thousand dwelling units in stressed housing projects have been completed, and keys handed over to home-buyers. Another forty thousand units will be completed in 2025, further helping middle-class families who were paying EMIs on loans taken for apartments, while also paying rent for their current dwellings.",
+      "topic": "Urban Development & Housing",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "73",
+      "page_number": 17,
+      "paragraph_text": "Building on this success, SWAMIH Fund 2 will be established as a blended finance facility with contribution from the Government, banks and private investors. This fund of ` 15,000 crore will aim for expeditious completion of another 1 lakh units.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "15,000 crore",
+        "1 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "74",
+      "page_number": 17,
+      "paragraph_text": "For furthering PPPs and assisting the private sector in project planning, access to relevant data and maps from the PM Gati Shakti portal will be provided.",
+      "topic": "Railways & Transport",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "75",
+      "page_number": 17,
+      "paragraph_text": "Top 50 tourist destination sites in the country will be developed in partnership with states through a challenge mode. Land for building key infrastructure will have to be provided by states. Hotels in those destinations will be included in the infrastructure HML.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-41",
+      "page_number": 17,
+      "paragraph_text": "1) Organizing intensive skill-development programmes for our youth including in Institutes of Hospitality Management;",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-42",
+      "page_number": 17,
+      "paragraph_text": "2) Providing MUDRA loans for homestays;",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-43",
+      "page_number": 17,
+      "paragraph_text": "3) Improving ease of travel and connectivity to tourist destinations;",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-44",
+      "page_number": 18,
+      "paragraph_text": "4) Providing performance-linked incentives to states for effective destination management including tourist amenities, cleanliness, and marketing efforts; and",
+      "topic": "Environment & Green Growth",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-45",
+      "page_number": 18,
+      "paragraph_text": "5) Introducing streamlined e-visa facilities along with visa-fee waivers for certain tourist groups.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-46",
+      "page_number": 18,
+      "paragraph_text": "significance in the July Budget, there will be a special focus on destinations related to the life and times of Lord Buddha.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "78",
+      "page_number": 18,
+      "paragraph_text": "Medical Tourism and Heal in India will be promoted in partnership with the private sector along with capacity building and easier visa norms. C.",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-47",
+      "page_number": 18,
+      "paragraph_text": "Innovation initiative announced in the July Budget, I am now allocating",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-48",
+      "page_number": 18,
+      "paragraph_text": "` 20,000 crore.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "20,000 crore"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "80",
+      "page_number": 18,
+      "paragraph_text": "A Deep Tech Fund of Funds will also be explored to catalyze the next generation startups as a part of this initiative.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "81",
+      "page_number": 18,
+      "paragraph_text": "In the next five years, under the PM Research Fellowship scheme, we will provide ten thousand fellowships for technological research in IITs and IISc with enhanced financial support.",
+      "topic": "Education & Skill Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "82",
+      "page_number": 18,
+      "paragraph_text": "The 2nd Gene Bank with 10 lakh germplasm lines will be set up for future food and nutritional security. This will provide conservation support to both public and private sectors for genetic resources.",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [
+        "10 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-49",
+      "page_number": 18,
+      "paragraph_text": "geospatial infrastructure and data. Using PM Gati Shakti, this Mission will facilitate modernization of land records, urban planning, and design of infrastructure projects.",
+      "topic": "Railways & Transport",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-50",
+      "page_number": 19,
+      "paragraph_text": "of our manuscript heritage with academic institutions, museums, libraries and private collectors will be undertaken to cover more than 1 crore manuscripts. We will set up a National Digital Repository of Indian knowledge systems for knowledge sharing.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [
+        "1 crore"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "85",
+      "page_number": 19,
+      "paragraph_text": "Now, I move to Exports as the 4th engine. Exports as the 4th engine",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "86",
+      "page_number": 19,
+      "paragraph_text": "We will set up an Export Promotion Mission, with sectoral and ministerial targets, driven jointly by the Ministries of Commerce, MSME, and Finance. It will facilitate easy access to export credit, cross-border factoring support, and support to MSMEs to tackle non-tariff measures in overseas markets.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "87",
+      "page_number": 19,
+      "paragraph_text": "A digital public infrastructure, ‘BharatTradeNet’ (BTN) for international trade will be set-up as a unified platform for trade documentation and financing solutions. This will complement the Unified Logistics Interface Platform. The BTN will be aligned with international practices.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-51",
+      "page_number": 19,
+      "paragraph_text": "for our economy’s integration with global supply chains. Sectors will be identified based on objective criteria.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-52",
+      "page_number": 19,
+      "paragraph_text": "representatives will be formed for select products and supply chains.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "90",
+      "page_number": 19,
+      "paragraph_text": "Through this, there are huge opportunities related to Industry 4.0, which needs high skills and talent. Our youth have both. Our Government will support the domestic electronic equipment industry to leverage this opportunity for the benefit of the youth.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "91",
+      "page_number": 19,
+      "paragraph_text": "A national framework will be formulated as guidance to states for promoting Global Capability Centres in emerging tier 2 cities. This will suggest measures for enhancing availability of talent and infrastructure, buildingbyelaw reforms, and mechanisms for collaboration with industry.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-53",
+      "page_number": 20,
+      "paragraph_text": "warehousing for air cargo including high value perishable horticulture produce. Cargo screening and customs protocols will be streamlined and made userfriendly.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "93",
+      "page_number": 20,
+      "paragraph_text": "Now I move to ‘Reforms as the Fuel’, and detail specific reforms.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "94",
+      "page_number": 20,
+      "paragraph_text": "Over the past 10 years, our Government has implemented several reforms for convenience of tax payers, such as (1) faceless assessment, (2) tax payers charter, (3) faster returns, (4) almost 99 per cent returns being on selfassessment, and (5) Vivad se Vishwas scheme. Continuing these efforts, I reaffirm the commitment of the tax department to “trust first, scrutinize later”. I also propose to introduce the new income-tax bill next week. I will detail the indirect tax reforms and changes in direct taxes in Part B.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "99 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "95",
+      "page_number": 20,
+      "paragraph_text": "The FDI limit for the insurance sector will be raised from 74 to 100 per cent. This enhanced limit will be available for those companies which invest the entire premium in India. The current guardrails and conditionalities associated with foreign investment will be reviewed and simplified.",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [
+        "100 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "96",
+      "page_number": 20,
+      "paragraph_text": "The services of India Post Payment Bank will be deepened and expanded in rural areas.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "97",
+      "page_number": 20,
+      "paragraph_text": "NaBFID will set up a ‘Partial Credit Enhancement Facility’ for corporate bonds for infrastructure.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "98",
+      "page_number": 20,
+      "paragraph_text": "Public Sector Banks will develop ‘Grameen Credit Score’ framework to serve the credit needs of SHG members and people in rural areas.",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-54",
+      "page_number": 21,
+      "paragraph_text": "products will be set up.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-55",
+      "page_number": 21,
+      "paragraph_text": "process, the revamped Central KYC Registry will be rolled out in 2025. We will also implement a streamlined system for periodic updating.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-56",
+      "page_number": 21,
+      "paragraph_text": "will be rationalized. The scope for fast-track mergers will also be widened and",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-57",
+      "page_number": 21,
+      "paragraph_text": "the process made simpler.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-58",
+      "page_number": 21,
+      "paragraph_text": "Treaties (BIT) with two countries in 2024. To encourage sustained foreign investment and in the spirit of ‘first develop India’, the current model BIT will be revamped and made more investor-friendly.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "103",
+      "page_number": 21,
+      "paragraph_text": "In the last ten years in several aspects, including financial and nonfinancial, our Government has demonstrated a steadfast commitment to ‘Ease of Doing Business’. We are determined to ensure that our regulations must keep up with technological innovations and global policy developments. A light-touch regulatory framework based on principles and trust will unleash productivity and employment. Through this framework, we will update regulations that were made under old laws. To develop this modern, flexible, people-friendly, and trust-based regulatory framework appropriate for the twenty-first century, I propose four specific measures:",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "104",
+      "page_number": 21,
+      "paragraph_text": "A High-Level Committee for Regulatory Reforms will be set up for a review of all non-financial sector regulations, certifications, licenses, and permissions. The committee will be expected make recommendations within a year. The objective is to strengthen trust-based economic governance and take transformational measures to enhance ‘ease of doing business’, especially in matters of inspections and compliances. States will be encouraged to join in this endeavour.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "105",
+      "page_number": 22,
+      "paragraph_text": "An Investment Friendliness Index of States will be launched in 2025 to further the spirit of competitive cooperative federalism.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-59",
+      "page_number": 22,
+      "paragraph_text": "will be set up to evaluate impact of the current financial regulations and",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-60",
+      "page_number": 22,
+      "paragraph_text": "subsidiary instructions. It will also formulate a framework to enhance their responsiveness and development of the financial sector.",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-61",
+      "page_number": 22,
+      "paragraph_text": "Jan Vishwas Bill 2.0",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "107",
+      "page_number": 22,
+      "paragraph_text": "In the Jan Vishwas Act 2023, more than 180 legal provisions were decriminalized. Our Government will now bring up the Jan Vishwas Bill 2.0 to decriminalize more than 100 provisions in various laws.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "108",
+      "page_number": 22,
+      "paragraph_text": "Now I move to fiscal policy matters.",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "109",
+      "page_number": 22,
+      "paragraph_text": "In the July Budget, I had committed to staying the course for fiscal consolidation. Our endeavour will be to keep the fiscal deficit each year such that the Central Government debt remains on a declining path as a percentage of the GDP. The roadmap for the next 6 years has been detailed in the FRBM statement. Revised Estimates 2024-25",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "110",
+      "page_number": 22,
+      "paragraph_text": "The Revised Estimate of the total receipts other than borrowings is ` 31.47 lakh crore, of which the net tax receipts are ` 25.57 lakh crore. The Revised Estimate of the total expenditure is ` 47.16 lakh crore, of which the capital expenditure is about ` 10.18 lakh crore.",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [
+        "31.47 lakh crore",
+        "25.57 lakh crore",
+        "47.16 lakh crore",
+        "10.18 lakh crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "111",
+      "page_number": 22,
+      "paragraph_text": "The Revised Estimate of the fiscal deficit is 4.8 per cent of GDP. Budget Estimates 2025-26",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [
+        "4.8 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "112",
+      "page_number": 23,
+      "paragraph_text": "Coming to 2025-26, the total receipts other than borrowings and the total expenditure are estimated at ` 34.96 lakh crore and ` 50.65 lakh crore respectively. The net tax receipts are estimated at ` 28.37 lakh crore.",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [
+        "34.96 lakh crore",
+        "50.65 lakh crore",
+        "28.37 lakh crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "113",
+      "page_number": 23,
+      "paragraph_text": "The fiscal deficit is estimated to be 4.4 per cent of GDP.",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [
+        "4.4 per cent"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "114",
+      "page_number": 23,
+      "paragraph_text": "To finance the fiscal deficit, the net market borrowings from dated securities are estimated at ` 11.54 lakh crore. The balance financing is expected to come from small savings and other sources. The gross market borrowings are estimated at ` 14.82 lakh crore. I will now move to Part B.",
+      "topic": "Fiscal Policy & Deficit",
+      "exact_figures": [
+        "11.54 lakh crore",
+        "14.82 lakh crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "115",
+      "page_number": 24,
+      "paragraph_text": "My proposals relating to Customs aim to rationalize tariff structure and address duty inversion. These will also support domestic manufacturing and value addition, promote exports, facilitate trade and provide relief to common people.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-62",
+      "page_number": 24,
+      "paragraph_text": "announced in July 2024 Budget, I propose to:",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-63",
+      "page_number": 24,
+      "paragraph_text": "(i) remove seven tariff rates. This is over and above the seven tariff rates removed in 2023-24 budget. After this, there will be only eight remaining tariff rates including ‘zero’ rate.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-64",
+      "page_number": 24,
+      "paragraph_text": "(ii) apply appropriate cess to broadly maintain effective duty incidence except on a few items, where such incidence will reduce marginally.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-65",
+      "page_number": 24,
+      "paragraph_text": "(iii) levy not more than one cess or surcharge. Therefore, I propose to",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-66",
+      "page_number": 24,
+      "paragraph_text": "exempt Social Welfare Surcharge on 82 tariff lines that are subject to a cess.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "117",
+      "page_number": 24,
+      "paragraph_text": "I shall now take up sector specific proposals.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "118",
+      "page_number": 24,
+      "paragraph_text": "To provide relief to patients, particularly those suffering from cancer, rare diseases and other severe chronic diseases, I propose to add 36 lifesaving drugs and medicines to the list of medicines fully exempted from Basic Customs Duty (BCD). I also propose to add 6 lifesaving medicines to the list attracting concessional customs duty of 5%. Full exemption and concessional duty will also respectively apply on the bulk drugs for manufacture of the above.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "5%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-67",
+      "page_number": 24,
+      "paragraph_text": "run by pharmaceutical companies are fully exempt from BCD, provided the medicines are supplied free of cost to patients. I propose to add 37 more",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-68",
+      "page_number": 24,
+      "paragraph_text": "medicines along with 13 new patient assistance programmes.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "120",
+      "page_number": 25,
+      "paragraph_text": "In the July 2024 Budget, I had fully exempted BCD on 25 critical minerals that are not domestically available. I had also reduced BCD of 2 other such minerals to provide a major fillip to their processing especially by MSMEs. Now, I propose to fully exempt cobalt powder and waste, the scrap of lithium-ion battery, Lead, Zinc and 12 more critical minerals. This will help secure their availability for manufacturing in India and promote more jobs for our youth.",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-69",
+      "page_number": 25,
+      "paragraph_text": "agro-textiles, medical textiles and geo textiles at competitive prices, I propose to add two more types of shuttle-less looms to the list of fully exempted textile machinery. I also propose to revise the BCD rate on knitted fabrics covered by nine tariff lines from “10% or 20%” to “20% or ` 115 per kg, whichever is higher”.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "10%",
+        "20%"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "122",
+      "page_number": 25,
+      "paragraph_text": "In line with our ‘Make in India’ policy, and to rectify inverted duty structure, I propose to increase the BCD on Interactive Flat Panel Display (IFPD) from 10% to 20% and reduce the BCD to 5% on Open Cell and other components.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "10%",
+        "20%",
+        "5%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "123",
+      "page_number": 25,
+      "paragraph_text": "In 2023 -24 Budget, for the manufacture of Open Cells of LCD/LED TVs, I had reduced the BCD on parts of Open Cells from 5% to 2.5% . To further boost the manufacture of such Open Cells, the BCD on these parts will now stand exempted.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "5%",
+        "2.5%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "124",
+      "page_number": 25,
+      "paragraph_text": "To the list of exempted capital goods, I propose to add 35 additional capital goods for EV battery manufacturing, and 28 additional capital goods for mobile phone battery manufacturing. This will boost domestic manufacture of lithium-ion battery, both for mobile phones and electric vehicles.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "125",
+      "page_number": 25,
+      "paragraph_text": "Considering that shipbuilding has a long gestation period, I propose to continue the exemption of BCD on raw materials, components, consumables or parts for the manufacture of ships for another ten years. I also propose the same dispensation for ship breaking to make it more competitive.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "126",
+      "page_number": 26,
+      "paragraph_text": "To prevent classification disputes, I propose to reduce the BCD from 20% to 10% on Carrier Grade ethernet switches to make it at par with Non- Carrier Grade ethernet switches.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "20%",
+        "10%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "127",
+      "page_number": 26,
+      "paragraph_text": "To facilitate exports of handicrafts, I propose to extend the time period for export from six months to one year, further extendable by another three months, if required. I also propose to add nine items to the list of duty-free inputs.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "128",
+      "page_number": 26,
+      "paragraph_text": "I propose to fully exempt BCD on Wet Blue leather to facilitate imports for domestic value addition and employment. I also propose to exempt crust leather from 20% export duty to facilitate exports by small tanners.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "20%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "129",
+      "page_number": 26,
+      "paragraph_text": "To enhance India's competitiveness in the global seafood market, I propose to reduce BCD from 30% to 5% on Frozen Fish Paste (Surimi) for manufacture and export of its analogue products. I also propose to reduce BCD from 15% to 5% on fish hydrolysate for manufacture of fish and shrimp feeds.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [
+        "30%",
+        "5%",
+        "15%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "130",
+      "page_number": 26,
+      "paragraph_text": "In July 2024 Budget, to promote development of domestic MROs for aircraft and ships, I had extended the time limit for export of foreign origin goods that were imported for repairs, from 6 months to one year and further extendable by one year. I now propose to extend the same dispensation for railway goods.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "131",
+      "page_number": 26,
+      "paragraph_text": "Presently, the Customs Act, 1962 does not provide any time limit to finalize Provisional Assessments leading to uncertainty and cost to trade. As a measure of promoting ease of doing business, I propose to fix a time-limit of two years, extendable by a year, for finalising the provisional assessment.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "132",
+      "page_number": 27,
+      "paragraph_text": "I propose to introduce a new provision that will enable importers or exporters, after clearance of goods, to voluntarily declare material facts and pay duty with interest but without penalty. This will incentivise voluntary compliance. However, this will not apply in cases where department has already initiated audit or investigation proceedings.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "133",
+      "page_number": 27,
+      "paragraph_text": "For industry to better plan their imports, I propose to extend the time limit for the end-use of imported inputs in the relevant rules, from six months to one year. This will provide operational flexibility in view of cost and uncertainty of supply. Further, such importers will now have to file only quarterly statements instead of a monthly statement.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-70",
+      "page_number": 27,
+      "paragraph_text": "I now come to my Direct tax proposals.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "134",
+      "page_number": 27,
+      "paragraph_text": "In Part A, I have briefly underlined Taxation Reforms as one of key reforms to realize our vision of Viksit Bharat. In respect of criminal law, Our",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-71",
+      "page_number": 27,
+      "paragraph_text": "Bharatiya Danda Sanhita. I am happy to inform this August House and the country that the new income-tax bill will carry forward the same spirit of “Nyaya”. The new bill will be clear and direct in text with close to half of the present law, in terms of both chapters and words. It will be simple to understand for taxpayers and tax administration, leading to tax certainty and reduced litigation.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "135",
+      "page_number": 27,
+      "paragraph_text": "Reforms, however, are not a destination. They are a means to achieve good governance for our people and economy. Providing good governance primarily involves being responsive. The Thirukkural captures this in Verse 542, which reads: வான ாக்கி வாழும் உலககல்லாம் ம ் வ ் னகால்ன ாக்கி வாழுங் குடி. vaanokki vaalum ulakellaam mannavan koalnokki vaalung kuti",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-72",
+      "page_number": 27,
+      "paragraph_text": "Just as living beings live expecting rains,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-73",
+      "page_number": 27,
+      "paragraph_text": "Citizens live expecting good governance.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-74",
+      "page_number": 28,
+      "paragraph_text": "Our Government is committed to keeping an ear to the ground and a finger on the pulse, and responding while balancing our nation-building efforts. The following measures will detail just how our Government under the guidance of PM Modi has taken steps to understand and address the needs voiced by our citizens. My tax proposals are guided by this spirit.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-75",
+      "page_number": 28,
+      "paragraph_text": "I will come to my proposal on personal income tax towards the end.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "137",
+      "page_number": 28,
+      "paragraph_text": "I propose to rationalize Tax Deduction at Source (TDS) by reducing the number of rates and thresholds above which TDS is deducted. Further, threshold amounts for tax deduction will be increased for better clarity and uniformity. The limit for tax deduction on interest for senior citizens is being doubled from the present ` 50,000 to ` 1 lakh. Similarly, the annual limit of ` 2.40 lakh for TDS on rent is being increased to ` 6 lakh. This will reduce the number of transactions liable to TDS, thus benefitting small tax payers receiving small payments.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "1 lakh",
+        "2.40 lakh",
+        "6 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "138",
+      "page_number": 28,
+      "paragraph_text": "The threshold to collect tax at source (TCS) on remittances under RBI’s Liberalized Remittance Scheme (LRS) is proposed to be increased from ` 7 lakh to ` 10 lakh. I also propose to remove TCS on remittances for education purposes, where such remittance is out of a loan taken from a specified financial institution.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "7 lakh",
+        "10 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "139",
+      "page_number": 28,
+      "paragraph_text": "Both TDS and TCS are being applied on any transaction relating to sale of goods. To prevent such compliance difficulties, I propose to omit the TCS. I also propose that the provisions of the higher TDS deduction will now apply only in non-PAN cases.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "140",
+      "page_number": 29,
+      "paragraph_text": "In July 2024, the delay for payment of TDS up to the due date of filing statement was decriminalized. I propose to provide the same relaxation to TCS provisions as well.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-76",
+      "page_number": 29,
+      "paragraph_text": "in “Sabka Saath, Sabka Vikas, Sabka Vishwas and Sabka Prayas”. In line with this, we brought in updated return facility in 2022 for voluntary compliance by taxpayers who had omitted to report their correct income. Our trust in taxpayers was proved right. Nearly 90 lakh taxpayers voluntarily updated their incomes by paying additional tax. Taking this trust further, I now propose to extend the time-limit to file updated returns for any assessment year, from the current limit of two years, to four years.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "90 lakh"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-77",
+      "page_number": 29,
+      "paragraph_text": "trusts/institutions by increasing their period of registration from 5 years to 10 years. It is also proposed that disproportionate consequences do not arise for minor defaults, such as incomplete applications filed by charitable entities.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-78",
+      "page_number": 29,
+      "paragraph_text": "properties as nil only on the fulfilment of certain conditions. Considering the difficulties faced by taxpayers, it is proposed to allow the benefit of two such self-occupied properties without any condition.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "144",
+      "page_number": 29,
+      "paragraph_text": "To streamline the process of transfer pricing and to provide an alternative to yearly examination, I propose to introduce a scheme for determining arm's length price of international transaction for a block period of three years. This will be in line with global best practices.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "145",
+      "page_number": 29,
+      "paragraph_text": "With a view to reduce litigation and provide certainty in international taxation, the scope of safe harbour rules is being expanded.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "146",
+      "page_number": 29,
+      "paragraph_text": "A number of senior and very senior citizens have very old National Savings Scheme accounts. As interest is no longer payable on such accounts, I propose to exempt withdrawals made from NSS by individuals on or after the 29th of August, 2024. I am also proposing to allow similar treatment to NPS Vatsalya accounts as is available to normal NPS accounts, subject to overall limits.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "147",
+      "page_number": 30,
+      "paragraph_text": "In my speech in July 2024, I had promised that all processes including giving effect to appellate orders shall be digitalized and made paper-less over the next two years. I am happy to announce that digitalization is being made operational.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "148",
+      "page_number": 30,
+      "paragraph_text": "In July 2024, we brought in the Vivad Se Vishwas Scheme to resolve income tax disputes pending in appeal. The scheme has received a great response, with nearly 33,000 tax payers having availed of this scheme to settle their disputes.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "149",
+      "page_number": 30,
+      "paragraph_text": "I have a few proposals to promote investment and employment.",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "150",
+      "page_number": 30,
+      "paragraph_text": "It is proposed to provide a presumptive taxation regime for nonresidents who provide services to a resident company that is establishing or operating an electronics manufacturing facility. I further propose to introduce a safe harbour for tax certainty for non-residents who store components for supply to specified electronics manufacturing units.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "151",
+      "page_number": 30,
+      "paragraph_text": "Presently the tonnage tax scheme is available to only sea going ships. The benefits of existing tonnage tax scheme are proposed to be extended to inland vessels registered under the Indian Vessels Act, 2021 to promote inland water transport in the country.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "152",
+      "page_number": 30,
+      "paragraph_text": "We continue to support the Indian start-up eco-system. I propose to extend the period of incorporation by 5 years to allow the benefit available to start-ups which are incorporated before 1.4.2030.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "153",
+      "page_number": 30,
+      "paragraph_text": "In order to attract and promote additional activities in the IFSC, I am inter alia proposing specific benefits to ship-leasing units, insurance offices and treasury centres of global companies which are set up in IFSC. Further, to claim benefits, the cut-off date for commencement in IFSC has also been extended by five years to 31.3.2030.",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-79",
+      "page_number": 31,
+      "paragraph_text": "infrastructure and other such sectors. I propose to provide certainty of taxation to these entities on the gains from securities.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-80",
+      "page_number": 31,
+      "paragraph_text": "to the infrastructure sector, I propose to extend the date of making an investment by five more years, to 31st March, 2030.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "156",
+      "page_number": 31,
+      "paragraph_text": "Democracy, Demography and Demand are the key support pillars in our journey towards Viksit Bharat. The middle class provides strength for India’s growth. This Government under the leadership of Prime Minister Modi has always believed in the admirable energy and ability of the middle class in nation building. In recognition of their contribution, we have periodically reduced their tax burden. Right after 2014, the ‘Nil tax’ slab was raised to ` 2.5 lakh, which was further raised to ` 5 lakh in 2019 and to ` 7 lakh in 2023. This is reflective of our Government’s trust on the middle-class tax payers. I am now happy to announce that there will be no income tax payable upto income of ` 12 lakh (i.e. average income of ` 1 lakh per month other than special rate income such as capital gains) under the new regime. This limit will be ` 12.75 lakh for salaried tax payers, due to standard deduction of ` 75,000.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "2.5 lakh",
+        "5 lakh",
+        "7 lakh",
+        "12 lakh",
+        "1 lakh",
+        "12.75 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "157",
+      "page_number": 31,
+      "paragraph_text": "Slabs and rates are being changed across the board to benefit all taxpayers. The new structure will substantially reduce the taxes of the middle class and leave more money in their hands, boosting household consumption, savings and investment.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "158",
+      "page_number": 31,
+      "paragraph_text": "In the new tax regime, I propose to revise tax rate structure as follows: 0-4 lakh rupees",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "4 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-81",
+      "page_number": 31,
+      "paragraph_text": "4-8 lakh rupees 5 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "8 lakh",
+        "5 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-82",
+      "page_number": 31,
+      "paragraph_text": "8-12 lakh rupees 10 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "12 lakh",
+        "10 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-83",
+      "page_number": 31,
+      "paragraph_text": "12-16 lakh rupees 15 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "16 lakh",
+        "15 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-84",
+      "page_number": 31,
+      "paragraph_text": "16-20 lakh rupees 20 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "20 lakh",
+        "20 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-85",
+      "page_number": 31,
+      "paragraph_text": "20- 24 lakh rupees 25 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "24 lakh",
+        "25 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-86",
+      "page_number": 31,
+      "paragraph_text": "Above 24 lakh rupees 30 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "24 lakh",
+        "30 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "159",
+      "page_number": 32,
+      "paragraph_text": "To tax payers upto ` 12 lakh of normal income (other than special rate income such as capital gains) tax rebate is being provided in addition to the benefit due to slab rate reduction in such a manner that there is no tax payable by them. The total tax benefit of slab rate changes and rebate at different income levels can be illustrated with examples. A tax payer in the new regime with an income of ` 12 lakh will get a benefit of ` 80,000 in tax (which is 100% of tax payable as per existing rates). A person having income of ` 18 lakh will get a benefit of ` 70,000 in tax (30% of tax payable as per existing rates). A person with an income of ` 25 lakh gets a benefit of ` 1,10,000 (25% of his tax payable as per existing rates).",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "12 lakh",
+        "100%",
+        "18 lakh",
+        "30%",
+        "25 lakh",
+        "25%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "160",
+      "page_number": 32,
+      "paragraph_text": "Details of my tax proposals are given in the Annexure.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "161",
+      "page_number": 32,
+      "paragraph_text": "As a result of these proposals, revenue of about ₹ 1 lakh crore in direct taxes and ₹ 2600 crore in indirect taxes will be forgone. Mr. Speaker Sir, with this, I commend the budget to this august House. Jai Hind.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "₹ 1 lakh crore",
+        "₹ 2600 crore"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-87",
+      "page_number": 33,
+      "paragraph_text": "1) catalyzing enterprise development, employment and financial independence",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-88",
+      "page_number": 33,
+      "paragraph_text": "for rural women;",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-89",
+      "page_number": 33,
+      "paragraph_text": "2) accelerating creation of new employment and businesses for young farmers",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-90",
+      "page_number": 33,
+      "paragraph_text": "and rural youth;",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-91",
+      "page_number": 33,
+      "paragraph_text": "3) nurturing and modernizing agriculture for productivity improvement and",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-92",
+      "page_number": 33,
+      "paragraph_text": "warehousing, especially for marginal and small farmers; and",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-93",
+      "page_number": 33,
+      "paragraph_text": "4) diversifying opportunities for landless families.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-94",
+      "page_number": 33,
+      "paragraph_text": "1) development and commercial availability of climate resilient seeds,",
+      "topic": "Environment & Green Growth",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-95",
+      "page_number": 33,
+      "paragraph_text": "2) enhancing protein content,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-96",
+      "page_number": 33,
+      "paragraph_text": "3) increasing productivity,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-97",
+      "page_number": 33,
+      "paragraph_text": "4) improving post-harvest storage and management, and",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-98",
+      "page_number": 33,
+      "paragraph_text": "5) assuring remunerative prices to the farmers.",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-99",
+      "page_number": 34,
+      "paragraph_text": "1) rural community hub colocation;",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-100",
+      "page_number": 34,
+      "paragraph_text": "2) institutional account services;",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-101",
+      "page_number": 34,
+      "paragraph_text": "3) DBT, cash out and EMI pick-up;",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-102",
+      "page_number": 34,
+      "paragraph_text": "4) credit services to micro enterprises;",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-103",
+      "page_number": 34,
+      "paragraph_text": "5) insurance; and",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-104",
+      "page_number": 34,
+      "paragraph_text": "6) assisted digital services.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-105",
+      "page_number": 34,
+      "paragraph_text": "Manufacturing Mission - Furthering “Make in India",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-106",
+      "page_number": 34,
+      "paragraph_text": "The Mission’s mandate will include 5 focus areas:",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-107",
+      "page_number": 34,
+      "paragraph_text": "1) ease and cost of doing business;",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-108",
+      "page_number": 34,
+      "paragraph_text": "2) future ready workforce for in-demand jobs;",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-109",
+      "page_number": 34,
+      "paragraph_text": "3) a vibrant and dynamic MSME sector;",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-110",
+      "page_number": 34,
+      "paragraph_text": "4) availability of technology; and",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-111",
+      "page_number": 34,
+      "paragraph_text": "5) quality products.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-112",
+      "page_number": 35,
+      "paragraph_text": "A. LEGISLATIVE CHANGES IN CUSTOMS LAWS",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-113",
+      "page_number": 35,
+      "paragraph_text": "A.1 Amendments in the Customs Act, 1962",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-114",
+      "page_number": 35,
+      "paragraph_text": "(i) A new sub-section (1B) is being inserted in Section 18 to provide time limit of two years for finalization of provisional assessment. It also provides that this time limit may be extended by the Commissioner of Customs for a further period of one year if sufficient cause is shown. It further provides that, for the pending cases, the time-limit shall be computed from the date of assent of the Finance Bill, 2025.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-115",
+      "page_number": 35,
+      "paragraph_text": "(ii) A new sub-section (1C) is being inserted to provide for certain grounds on which the time-limit of two years for finalizing provisional assessment shall remain suspended.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-116",
+      "page_number": 35,
+      "paragraph_text": "(iii) A new section 18A is being inserted for voluntary revision of entry after clearance of goods to allow importers and exporters to revise any entry made in relation to the goods within a prescribed time and subject to conditions as may be prescribed. It also provides for treating such revised entry as self-assessment and allow payment of duty or treat the revised entry as a refund claim under section 27. It further provides for certain cases where this section will not apply.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-117",
+      "page_number": 35,
+      "paragraph_text": "(iv) A new Explanation is being inserted in sub-section 1 of section 27 to clarify that the period of limitation for claim of refund consequent to the revised entry under section 18A or amendment under Section 149 of the Customs Act, 1962, shall be one year from the date of payment of duty or interest.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-118",
+      "page_number": 35,
+      "paragraph_text": "(v) A new clause is being inserted in Explanation 1 to Section 28 to provide that the relevant date in the case of payment of duty as per the revised entry under section 18A is the date of payment of duty or interest.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-119",
+      "page_number": 35,
+      "paragraph_text": "(vi) A new clause is being inserted after clause (d) and (e) of section 127A to define Interim Board, Member of the Interim Board and pending applications.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-120",
+      "page_number": 35,
+      "paragraph_text": "(vii) A new sub-section (6) is being inserted after sub-section (5) in section 127B to provide end date for receipt of applications under this section.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-121",
+      "page_number": 36,
+      "paragraph_text": "(viii) A new sub-section (12) is being inserted after sub-section (11) in section 127C to make applicable the sub-sections of Section 127C of the Customs Act, 1962 to the Interim Board.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-122",
+      "page_number": 36,
+      "paragraph_text": "(ix) A new sub-section (3) is being inserted after sub-section (2) in section 127D clarifying that the powers of Settlement",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-123",
+      "page_number": 36,
+      "paragraph_text": "provisions of this section shall, mutatis mutandis, apply to the Interim Board as they apply to the Settlement Commission.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-124",
+      "page_number": 36,
+      "paragraph_text": "(x) A new sub-section (5) is being inserted after sub-section (4) of section 127F providing that the powers and functions of",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-125",
+      "page_number": 36,
+      "paragraph_text": "the Interim Board.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-126",
+      "page_number": 36,
+      "paragraph_text": "(xi) A Proviso to section 127G of the Customs Act, 1962 is being inserted to provide that the powers and functions of",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-127",
+      "page_number": 36,
+      "paragraph_text": "or performed by the Interim Board.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-128",
+      "page_number": 36,
+      "paragraph_text": "(xii) A new sub-section (4) is being inserted after sub-section (3) in section 127H of the Customs Act, 1962 to provide that the powers and functions of Settlement Commission under this section shall be exercised or performed by the Interim Board.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-129",
+      "page_number": 36,
+      "paragraph_text": "These changes shall come into effect from date of assent to the Finance Bill, 2025",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-130",
+      "page_number": 36,
+      "paragraph_text": "A.2 Amendments in the Customs Tariff Act, 1975",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-131",
+      "page_number": 36,
+      "paragraph_text": "a) The First Schedule to the Customs Tariff Act, 1975 is being amended to, -",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-132",
+      "page_number": 36,
+      "paragraph_text": "(i) revise tariff rates on certain industrial tariff items",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-133",
+      "page_number": 36,
+      "paragraph_text": "(ii) add 178 new tariff entries in chapter 10, 20, 27, 28, 29, 38 and 71 and substitute/delete 63 tariff entries; insert supplementary notes in chapter 10, 20, 29 and 38 and amend 2 supplementary notes. This is to align the tariff lines with WCO classification and better identification of goods.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-134",
+      "page_number": 36,
+      "paragraph_text": "These changes shall come into effect from 1.5.2025.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-135",
+      "page_number": 37,
+      "paragraph_text": "B. LEGISLATIVE CHANGES IN GST LAWS",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-136",
+      "page_number": 37,
+      "paragraph_text": "[Save as otherwise provided, these changes will be brought into effect from a date to be notified in coordination with States, as per recommendations of the GST council]",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-137",
+      "page_number": 37,
+      "paragraph_text": "B.1 Amendments in section 2 of the CGST Act, 2017:",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-138",
+      "page_number": 37,
+      "paragraph_text": "a) Clause (61) is being amended to explicitly provide for distribution of",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-139",
+      "page_number": 37,
+      "paragraph_text": "input tax credit by the Input Service Distributor in respect of interstate supplies on which tax has to be paid on reverse charge basis, by inserting reference to sub-section (3) and sub-section (4) of section 5 of Integrated Goods and Services Tax Act. This amendment will be effective from 1st April, 2025.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-140",
+      "page_number": 37,
+      "paragraph_text": "b) Clause (69) (c) is being amended to insert an Explanation to provide",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-141",
+      "page_number": 37,
+      "paragraph_text": "for definitions of the terms 'Local Fund' and 'Municipal Fund' used in the definition of \"local authority\" under the said clause so as to clarify the scope of the said terms.",
+      "topic": "Urban Development & Housing",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-142",
+      "page_number": 37,
+      "paragraph_text": "c) A new clause (112A) is being inserted to provide definition of Unique",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-143",
+      "page_number": 37,
+      "paragraph_text": "B.2 Amendments in Section 12 and 13 of the CGST Act, 2017",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-144",
+      "page_number": 37,
+      "paragraph_text": "Sub-section (4) of Section 12 and Sub-section (4) of Section 13 relating to time of supply in respect of vouchers are being omitted.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-145",
+      "page_number": 37,
+      "paragraph_text": "B.3 Amendments in Section 17 of the CGST Act, 2017",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-146",
+      "page_number": 37,
+      "paragraph_text": "Clause (d) of sub-section (5) is being amended to substitute the words \"plant or machinery\" with the words \"plant and machinery\" with effect from 1st July, 2017.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-147",
+      "page_number": 37,
+      "paragraph_text": "B.4 Amendments in Section 20 of the CGST Act, 2017",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-148",
+      "page_number": 37,
+      "paragraph_text": "Section 20(1) and Section 20(2) are being amended to explicitly provide for distribution of input tax credit by the Input Service Distributor in respect of inter-state supplies, on which tax has to be paid on reverse charge basis, by inserting reference to sub-section (3) and sub-section",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "4",
+      "page_number": 37,
+      "paragraph_text": "of section 5 of Integrated Goods and Services Tax Act in sub-section",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 37,
+      "paragraph_text": "of section 20. The amendment will be effective from 1st April, 2025. B.5 Amendments in Section 34 of the CGST Act, 2017 The Proviso to sub-section (2) is being amended to explicitly provide for requirement of reversal of corresponding input tax credit in respect of a credit-note, if availed, by the registered recipient, for the purpose of reduction of tax liability of the supplier in respect of the said credit note. B.6 Amendments in Section 38 of the CGST Act, 2017 a) Section 38(1) is being amended to omit the expression \"autogenerated\". b) Section 38(2) is being amended to omit the expression \"autogenerated\" and to insert the expression \"including\" after the words \"by the recipient\" in clause (b) to make the said clause more inclusive. c) Section 38(2) is also being amended to insert a new clause (c) to provide an enabling clause to prescribe other details to be made available in statement of input tax credit. B.7 Amendments in Section 39 of the CGST Act, 2017 Section 39(1) is being amended to provide an enabling clause to prescribe certain conditions and restriction for filing of return. B.8. Amendments in Section 107 and 112 of the CGST Act, 2017 a) Section 107(6) is being amended to provide for 10% mandatory predeposit of penalty amount for appeals before Appellate Authority in cases involving only demand of penalty without any demand for tax. b) Section 112(8) is amended to provide for 10% mandatory pre-deposit of penalty amount for appeals before Appellate Tribunal in cases involving only demand of penalty without any demand for tax. B.9 Insertion of a new section 122B of the CGST Act, 2017 A new Section 122B is being inserted to provide penalties for contraventions of provisions related to the Track and Trace Mechanism provided under section 148A. B.10 Insertion of a new section 148A of the CGST Act, 2017 Section 148A is being inserted to provide for enabling mechanism for a Track and Trace Mechanism for specified commodities. B.11 Amendments in Schedule III of the CGST Act,2017 Schedule III is being amended, w.e.f. 01.7.2017 to,₋ a) insert a new Entry (aa) in paragraph 8 to provide that the supply of goods warehoused in a Special Economic Zone or in a Free Trade Warehousing Zone to any person before clearance for exports or to the Domestic Tariff Area shall be treated neither as supply of goods nor as supply of services. b) Amend Explanation 2, w.e.f. 01.07.2017 to clarify that the said explanation would be applicable in respect of entry (a) of paragraph 8. c) Insert Explanation 3 to define the terms 'Special Economic Zone', 'Free Trade Warehousing Zone' and 'Domestic Tariff Area', for the purpose of the proposed entry (aa) in paragraph 8. d) To provide that no refund of tax already paid will be available for the transactions referred above. C. OTHER PROVISIONS IN THE FINANCE BILL C.1 Special Provision for Exemption from Service Tax in Certain Cases: Services provided or agreed to be provided by insurance companies by way of reinsurance services under the Weather Based Crop Insurance",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "10%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-149",
+      "page_number": 39,
+      "paragraph_text": "Scheme (MNAIS), are being exempted from service tax for the period commencing from 1st April, 2011 and ending with 30th June, 2017.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-150",
+      "page_number": 39,
+      "paragraph_text": "D.1. Reduction in customs duty to reduce input costs, deepen value",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-151",
+      "page_number": 39,
+      "paragraph_text": "addition, promote export competitiveness, correct inverted duty structure, boost domestic manufacturing etc [with effect from 2.2.2025]",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-152",
+      "page_number": 39,
+      "paragraph_text": "fish paste (surimi) for manufacture of surimi analogue products for export",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-153",
+      "page_number": 40,
+      "paragraph_text": "aquatic feed 15 5",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-154",
+      "page_number": 40,
+      "paragraph_text": "pyrimidine ring (whether or not hydrogenated) or piperazine ring in the structure classified under tariff sub heading 2933 59",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-155",
+      "page_number": 40,
+      "paragraph_text": "mixtures of odoriferous substances of a kind used in food or drink industries classified under tariff sub heading 3302 10",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-156",
+      "page_number": 40,
+      "paragraph_text": "classified under tariff subheading 3824 60 30 20",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 40,
+      "paragraph_text": "Waste and scrap of Antimony, Beryllium, Bismuth, Cobalt, Cadmium, Molybdenum, Rhenium, Tantalum, Tin, Tungsten, Zirconium,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-157",
+      "page_number": 40,
+      "paragraph_text": "items 74040012, 74040019 and 74040022",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 40,
+      "paragraph_text": "Addition of 6 more medicines in List 3 and bulk drugs for their manufacture As applicable",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 41,
+      "paragraph_text": "Addition of 36 more medicines in List 4 and bulk drugs for their manufacture As applicable",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 41,
+      "paragraph_text": "Addition of 37 more medicines and 13 Patient Assistance Programmes in the list of duty free imports by pharmaceutical companies for supply free of cost to patients As applicable",
+      "topic": "Health & Family Welfare",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-158",
+      "page_number": 41,
+      "paragraph_text": "(below 650 meters per minute) and",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-159",
+      "page_number": 41,
+      "paragraph_text": "(below 1000 meters per minute) for use in textile industry",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-160",
+      "page_number": 41,
+      "paragraph_text": "import by bonafide exporters for manufacture of handicrafts",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-161",
+      "page_number": 41,
+      "paragraph_text": "of 35 capital goods/machinery for use in the manufacture of lithium-ion battery of",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-162",
+      "page_number": 41,
+      "paragraph_text": "and 28 capital goods/machinery for use in the manufacture of lithium-ion battery of mobile phones",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 41,
+      "paragraph_text": "Inputs/ parts and sub-parts of PCBA, camera module, connectors and inputs or raw materials for use in 2.5",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-163",
+      "page_number": 42,
+      "paragraph_text": "manufacture of wired headset, microphone and receiver, USB cable, fingerprint reader/ sensor of cellular mobile phone",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 42,
+      "paragraph_text": "Specified inputs/parts (chip on film,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-164",
+      "page_number": 42,
+      "paragraph_text": "use in manufacture of open cells of",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-165",
+      "page_number": 42,
+      "paragraph_text": "module, Touch Glass sheet and",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-166",
+      "page_number": 42,
+      "paragraph_text": "manufacture of Interactive Flat Panel",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-167",
+      "page_number": 42,
+      "paragraph_text": "including its spares and consumables",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-168",
+      "page_number": 42,
+      "paragraph_text": "vehicles and launching of satellites",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-169",
+      "page_number": 42,
+      "paragraph_text": "capacity not exceeding 1600 CC (CBU)",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-170",
+      "page_number": 42,
+      "paragraph_text": "2 (i) Engine capacity 1600 CC & above (CBU)",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-171",
+      "page_number": 43,
+      "paragraph_text": "D.2. Increase in Customs duty [with effect from 02.02.2025]",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-172",
+      "page_number": 43,
+      "paragraph_text": "items 6004 10 00, 6004 90 00, 6006 22 00, 6006 31 00, 6006 32 00, 6006 33 00, 6006 34 00, 6006 42 00 and 6006 90 00",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-173",
+      "page_number": 43,
+      "paragraph_text": "10/20 20 or Rs 115 per kg, whichever",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "Rs 115"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-174",
+      "page_number": 43,
+      "paragraph_text": "under tariff item 8528 59 00 (CBU)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-175",
+      "page_number": 43,
+      "paragraph_text": "D.3. Decrease in Tariff rate with no change in Effective rate [With effect from 02.02.2025]",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-176",
+      "page_number": 43,
+      "paragraph_text": "crude, glycerol waters, glycerol lye covered by tariff item 1520 00 00",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-177",
+      "page_number": 43,
+      "paragraph_text": "products and preparations of chemical or allied industries covered under tariff item 3824 99 00",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-178",
+      "page_number": 43,
+      "paragraph_text": "or roughly trimmed, merely cut into blocks, slabs and other (tariff sub heading 2515 12 and tariff items, 2525 11 00, 2516 11 00, 2516 12 00)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-179",
+      "page_number": 44,
+      "paragraph_text": "tariff heading 3406",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-180",
+      "page_number": 44,
+      "paragraph_text": "and PVC flex sheets (tariff headings 3920, 3921)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-181",
+      "page_number": 44,
+      "paragraph_text": "covered under tariff headings 6401 to 6405",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-182",
+      "page_number": 44,
+      "paragraph_text": "and articles thereof under heading 6802 except 6802 99 00",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-183",
+      "page_number": 44,
+      "paragraph_text": "items 6802 10 00 , 6802 21 10 , 6802 21 20 , 6802 21 90 , 6802 91 00 and 6802 92 00",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-184",
+      "page_number": 44,
+      "paragraph_text": "thickness less than 0.5 mm",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-185",
+      "page_number": 44,
+      "paragraph_text": "less than 0.5mm",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-186",
+      "page_number": 44,
+      "paragraph_text": "thickness greater than or equal to 4.75 mm but not exceeding 10mm",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-187",
+      "page_number": 44,
+      "paragraph_text": "greater than or equal to 3 mm but less than 4.75 mm",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-188",
+      "page_number": 44,
+      "paragraph_text": "width 600mm or more- Other nickel chrome austenitic type",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-189",
+      "page_number": 44,
+      "paragraph_text": "width 600mm or more- Other sheets and plates",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-190",
+      "page_number": 45,
+      "paragraph_text": "of iron and steel",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "21",
+      "page_number": 45,
+      "paragraph_text": "Others-tanks and drums etc. 25 15",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-191",
+      "page_number": 45,
+      "paragraph_text": "principally designed for the transport of persons, including station wagons and racing cars, under tariff heading 8703 >USD 40000",
+      "topic": "Railways & Transport",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-192",
+      "page_number": 45,
+      "paragraph_text": "125 (tariff rate)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-193",
+      "page_number": 45,
+      "paragraph_text": "70 (tariff rate)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-194",
+      "page_number": 45,
+      "paragraph_text": "100 BCD + 10 SWS (effective",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-195",
+      "page_number": 45,
+      "paragraph_text": "vehicles principally designed for the transport of persons, including station wagons and racing cars, under tariff heading 8703",
+      "topic": "Railways & Transport",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-196",
+      "page_number": 45,
+      "paragraph_text": "125 BCD + 12.5 SWS",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-197",
+      "page_number": 45,
+      "paragraph_text": "cycles fitted with an auxiliary motor,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-198",
+      "page_number": 45,
+      "paragraph_text": "100 (tariff) 70(tariff)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-199",
+      "page_number": 46,
+      "paragraph_text": "with or without side-cars under tariff heading 8711",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-200",
+      "page_number": 46,
+      "paragraph_text": "and cycles fitted with an auxiliary motor, with or without side-cars under tariff heading 8711",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-201",
+      "page_number": 46,
+      "paragraph_text": "100 BCD +10 SWS",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "34",
+      "page_number": 46,
+      "paragraph_text": "Bicycles under tariff item 8712 00 10 35 20 (+15 AIDC)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-202",
+      "page_number": 46,
+      "paragraph_text": "or sports; rowing boats and canoes covered under tariff heading 8903",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-203",
+      "page_number": 46,
+      "paragraph_text": "meters for alternating current (Smart Meters) under tariff item 9028 30 10",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-204",
+      "page_number": 46,
+      "paragraph_text": "item 9503 00 91 for manufacture of electronic toys",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-205",
+      "page_number": 46,
+      "paragraph_text": "25 BCD + 2.5 SWS 20 BCD+",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-206",
+      "page_number": 46,
+      "paragraph_text": "D.4. Decrease in Tariff rate with reduction in effective rate [With effect from 02.02.2025]",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-207",
+      "page_number": 46,
+      "paragraph_text": "and mixtures of odoriferous substances for use in food and drink industry",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-208",
+      "page_number": 46,
+      "paragraph_text": "heading 3824 60",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-209",
+      "page_number": 47,
+      "paragraph_text": "thereof under tariff heading 7113; articles of goldsmiths’ or silversmiths’ wares and parts thereof under tariff heading 7114",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-210",
+      "page_number": 47,
+      "paragraph_text": "covered under tariff heading 8702",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-211",
+      "page_number": 47,
+      "paragraph_text": "covered under tariff heading 8704",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-212",
+      "page_number": 47,
+      "paragraph_text": "heading 9402), whether or not convertible into beds, and parts thereof, covered under tariff heading 9401",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-213",
+      "page_number": 47,
+      "paragraph_text": "thereof covered under tariff heading 9403",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-214",
+      "page_number": 47,
+      "paragraph_text": "bedding and similar furnishing etc covered under tariff heading 9405",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-215",
+      "page_number": 47,
+      "paragraph_text": "including searchlights and spotlights and parts thereof etc",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-216",
+      "page_number": 47,
+      "paragraph_text": "tariff item 9503 00 91",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-217",
+      "page_number": 48,
+      "paragraph_text": "tariff item 9802 00 00 (other than those attracting 10% BCD on specified end use)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "10%"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-218",
+      "page_number": 48,
+      "paragraph_text": "by a passenger or a member of a crew in his baggage, under tariff heading 9803",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-219",
+      "page_number": 48,
+      "paragraph_text": "100 (tariff rate)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-220",
+      "page_number": 48,
+      "paragraph_text": "70 (tariff rate)",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-221",
+      "page_number": 48,
+      "paragraph_text": "35+ 3.5 SWS (effective rate)",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-222",
+      "page_number": 48,
+      "paragraph_text": "35 (effective rate)",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-223",
+      "page_number": 48,
+      "paragraph_text": "personal use classified under heading 9804 other than those at 10% BCD",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "10%"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-224",
+      "page_number": 48,
+      "paragraph_text": "E. Export duty on Leather [with effect from 2.2.2025]",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-225",
+      "page_number": 48,
+      "paragraph_text": "F. Trade Facilitation Measures",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-226",
+      "page_number": 48,
+      "paragraph_text": "F.1. Increase in duration for export of handicrafts",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-227",
+      "page_number": 48,
+      "paragraph_text": "inputs by bonafide exporters is being increased from 6 months to 1 year, further extendable by 3 months.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-228",
+      "page_number": 48,
+      "paragraph_text": "F.2. Removal of Customs (Import of Goods at Concessional rate of duty or For Specific End Use) Rules 2022 (IGCR) condition for import of seeds for use in manufacture of Lab Grown Diamonds",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-229",
+      "page_number": 48,
+      "paragraph_text": "The IGCR condition for custom duty exemption on import of seeds for use in manufacture of rough Lab Grown Diamond is being removed.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-230",
+      "page_number": 48,
+      "paragraph_text": "F.3. Extension of time limit for export",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-231",
+      "page_number": 49,
+      "paragraph_text": "The time limit for export of foreign origin goods imported for repairs is being extended from 6 months to one year further extendable by one year for railway goods.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-232",
+      "page_number": 49,
+      "paragraph_text": "F.4. Amendment of Customs (Import of Goods at Concessional Rate of Duty or For Specified End Use ) Rules, 2022",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-233",
+      "page_number": 49,
+      "paragraph_text": "Rules 6 and 7 are being amended to increase the time limit for fulfilling end use from current six months to one year and to file only a quarterly statement instead of monthly statement.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-234",
+      "page_number": 49,
+      "paragraph_text": "Note: AIDC – Agriculture Infrastructure and Development Cess; SWS – Social",
+      "topic": "Agriculture & Rural Development",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-235",
+      "page_number": 49,
+      "paragraph_text": "There are few other changes of minor nature. For details of the budget proposals, the Explanatory Memorandum and other relevant budget documents may be referred to.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-236",
+      "page_number": 50,
+      "paragraph_text": "(i) Personal Income-tax reforms with special focus on middle class",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 50,
+      "paragraph_text": "Substantial relief is proposed under the new tax regime with new slabs and tax rates as under: -",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-237",
+      "page_number": 50,
+      "paragraph_text": "Upto ` 4,00,000",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-238",
+      "page_number": 50,
+      "paragraph_text": "From ` 4,00,001 to ` 8,00,000 5 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "5 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-239",
+      "page_number": 50,
+      "paragraph_text": "From ` 8,00,001 to ` 12,00,000 10 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "10 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-240",
+      "page_number": 50,
+      "paragraph_text": "From ` 12,00,001 to ` 16,00,000 15 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "15 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-241",
+      "page_number": 50,
+      "paragraph_text": "From ` 16,00,001 to ` 20,00,000 20 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "20 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-242",
+      "page_number": 50,
+      "paragraph_text": "From ` 20,00,001 to ` 24,00,000 25 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "25 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-243",
+      "page_number": 50,
+      "paragraph_text": "Above ` 24,00,000 30 per cent",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "30 per cent"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 50,
+      "paragraph_text": "Rebate on income-tax • Resident individual with total income up to ` 7,00,000 do not pay any tax due to rebate under the new tax regime. It is proposed to increase the rebate for the resident individual under the new regime so that they do not pay tax if their total income is up to ` 12,00,000. Marginal relief as provided earlier under the new tax regime is also applicable for income marginally higher than ` 12,00,000. • A few examples for calculation of tax benefit are given in the table below:",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-244",
+      "page_number": 51,
+      "paragraph_text": "Full upto Rs 12",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "Rs 12"
+      ],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-245",
+      "page_number": 51,
+      "paragraph_text": "8 lac 30,000 20,000 10,000 20,000 30,000 0",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-246",
+      "page_number": 51,
+      "paragraph_text": "9 lac 40,000 30,000 10,000 30,000 40,000 0",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-247",
+      "page_number": 51,
+      "paragraph_text": "10 lac 50,000 40,000 10,000 40,000 50,000 0",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-248",
+      "page_number": 51,
+      "paragraph_text": "11 lac 65,000 50,000 15,000 50,000 65,000 0",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-249",
+      "page_number": 51,
+      "paragraph_text": "12 lac 80,000 60,000 20,000 60,000 80,000 0",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-250",
+      "page_number": 51,
+      "paragraph_text": "16 lac 1,70,000 1,20,000 50,000 0 50,000 1,20,000",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-251",
+      "page_number": 51,
+      "paragraph_text": "20 lac 2,90,000 2,00,000 90,000 0 90,000 2,00,000",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-252",
+      "page_number": 51,
+      "paragraph_text": "24 lac 4,10,000 3,00,000 1,10,000 0 1,10,000 3,00,000",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-253",
+      "page_number": 51,
+      "paragraph_text": "50 lac 11,90,000 10,80,000 1,10,000 0 1,10,000 10,80,000",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-254",
+      "page_number": 51,
+      "paragraph_text": "(ii) Rationalization of TDS/TCS for easing difficulties",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 51,
+      "paragraph_text": "Rationalization tax deducted at source (TDS) and tax collected at source (TCS) rates: • To reduce multiplicity of rates and compliance burden, it is proposed to bring down certain TDS and TCS rates in certain sections as below: . No",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 51,
+      "paragraph_text": "Section 194LBC - Income in respect of investment in securitization trust 25% if payee is",
+      "topic": "General / Economic Overview",
+      "exact_figures": [
+        "25%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 51,
+      "paragraph_text": "Sub-section (1) of section 206C (i) TCS on timber or any other forest produce (not being tendu leaves) obtained under a forest lease and (ii) TCS on timber obtained by any mode other than under a forest lease 2.5% 2% 0.5% after ` 7 lakhs",
+      "topic": "Environment & Green Growth",
+      "exact_figures": [
+        "2.5%",
+        "2%",
+        "0.5%",
+        "7 lakh"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 51,
+      "paragraph_text": "Sub-section (1G) of section 206C – TCS on remittance under LRS for purpose of education, financed by loan from financial institution • It is further proposed to increase certain thresholds for requirement to deduct tax at source or collect tax at source under certain sections, as below: S.No",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 52,
+      "paragraph_text": "193 - Interest on securities",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 52,
+      "paragraph_text": "(i) 50,000/- for senior (i) 1,00,000/- for senior citizen; (ii) 40,000/- in case of citizen (ii) 50,000/- in case of 194A - Interest other than",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-255",
+      "page_number": 52,
+      "paragraph_text": "others when payer is bank, cooperative society and",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-256",
+      "page_number": 52,
+      "paragraph_text": "others when payer is bank, cooperative society and post",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-257",
+      "page_number": 52,
+      "paragraph_text": "post office (iii) 5,000/- in other cases",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-258",
+      "page_number": 52,
+      "paragraph_text": "office (iii) 10,000/- in other cases",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 52,
+      "paragraph_text": "194 – Dividend, for an individual shareholder 5,000/- 10,000/-",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "4",
+      "page_number": 52,
+      "paragraph_text": "194K - Income in respect of units of a mutual fund or specified company or undertaking 5,000/- 10,000/-",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "5",
+      "page_number": 52,
+      "paragraph_text": "194B - Winnings from lottery, crossword puzzle etc.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-259",
+      "page_number": 52,
+      "paragraph_text": "10,000/- in respect of a single transaction",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "6",
+      "page_number": 52,
+      "paragraph_text": "194BB - Winnings from horse race",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "7",
+      "page_number": 52,
+      "paragraph_text": "194D - Insurance commission exceeding 10,000/- during the financial year 15,000/- 20,000/-",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "8",
+      "page_number": 52,
+      "paragraph_text": "194G - Income by way of commission, prize etc. on lottery tickets 15,000/- 20,000/-",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-260",
+      "page_number": 52,
+      "paragraph_text": "15,000/- 20,000/-",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "10",
+      "page_number": 52,
+      "paragraph_text": "194-I Rent 2,40,000/- during the financial year 50,000/- per month or part of a month",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "11",
+      "page_number": 53,
+      "paragraph_text": "194J - Fee for professional or technical services 30,000/- 50,000/-",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "12",
+      "page_number": 53,
+      "paragraph_text": "194LA - Income by way of enhanced compensation 2,50,000/- 5,00,000/-",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-261",
+      "page_number": 53,
+      "paragraph_text": "tour program package",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-262",
+      "page_number": 53,
+      "paragraph_text": "7,00,000/- 10,00,000/-",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-263",
+      "page_number": 53,
+      "paragraph_text": "(iii) Encouraging voluntary compliance",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 53,
+      "paragraph_text": "Extending the time-limit to file the updated return: • It is proposed to extend the time-limit to file the updated return from the existing 24 months to 48 months from the end of the relevant assessment year. The additional tax payable shall be 60% of the aggregate of tax and interest payable on additional income for filing updated return during the period of 24 months to 36 months from the end of relevant assessment year. Additional tax payable shall be 70% of the aggregate of tax and interest payable for filing updated return during the period of 36 months to 48 months from the end of relevant assessment year subject to certain conditions.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [
+        "60%",
+        "70%"
+      ],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 53,
+      "paragraph_text": "Obligation to furnish information in respect of crypto-asset: • It is proposed to bring amendment in the Act to provide for that a prescribed reporting entity in respect of a crypto-asset shall furnish information in respect of a transaction in such crypto asset, in a statement as prescribed. It is also proposed to align the definition of virtual digital asset accordingly.",
+      "topic": "Technology, Digital & AI",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 53,
+      "paragraph_text": "Annual value of the self-occupied property simplified: • It is proposed to provide that the annual value of the property consisting of a house or any part thereof shall be taken as nil, if the owner occupies it for his own residence or cannot actually occupy it due to any reason. (iv) Reducing compliance burden",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 54,
+      "paragraph_text": "Reduction in compliance burden by omission of TCS on sale of specified goods: • To reduce compliance burden of the taxpayers, it is proposed to no tax will be collected at source on sale of specified goods of value of more than fifty lakhs.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 54,
+      "paragraph_text": "Removal of higher TDS/TCS for non-filers of return of income: • To reduce compliance burden on the deductor/collector, it is proposed to omit section 206AB and section 206CCA of the Act.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 54,
+      "paragraph_text": "Definition of “forest produce” rationalized: • It is proposed to clarify the meaning of “forest produce” u/s 206C(1) of the Act to remove any ambiguity regarding definition of the same. • It is also proposed that TCS be collected only on “any other forest produce which is obtained under a forest lease.” (v) Ease of doing business",
+      "topic": "Environment & Green Growth",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 54,
+      "paragraph_text": "Extension of time limit u/s 80-IAC for startups: • It is proposed to extend the benefit provided under Section 80-IAC to startups for another period of five years, i.e. the benefit will be available to eligible start-ups incorporated before 01.04.2030.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 54,
+      "paragraph_text": "Parity in rates of long term capital gain on transfer of securities by nonresident: • It is proposed to bring parity between the taxation of capital gains on transfer of capital assets between residents and non-residents being",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-264",
+      "page_number": 54,
+      "paragraph_text": "capital gains on transfer of securities.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 54,
+      "paragraph_text": "Simplification of tax provisions for charitable trusts/institutions: • It is proposed to increase the period of validity of registration of trust or institution from 5 years to 10 years for smaller trusts or institutions. • It is proposed to rationalize the definition of specified violation for cancellation of registration of trust or institution so as to not apply the same for minor default such as in-complete applications. • It is also proposed to rationalize the definition of persons making substantial contribution to a trust or institution for denial of exemption.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "4",
+      "page_number": 55,
+      "paragraph_text": "Rationalization in taxation of business trusts: • It is proposed to provide that the total income of a business trust which is charged to tax at the maximum marginal rate, shall be subject to the provisions of section 112A of the Act as well, as it is subject to provisions of section 111A and section 112 of the Act.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "5",
+      "page_number": 55,
+      "paragraph_text": "Harmonization of Significant Economic Presence applicability with business connection: • It is proposed to provide that significant economic presence of a nonresident in India shall not include the transactions or activities which are confined to the purchase of goods in India for the purpose of export.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "6",
+      "page_number": 55,
+      "paragraph_text": "Bringing clarity in income on redemption of Unit Linked Insurance Policy: • It is proposed to clarify that the profit and gains from the redemption of unit linked insurance policies to which exemption under section 10(10D) does not apply, shall be charged to tax as capital gains.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "7",
+      "page_number": 55,
+      "paragraph_text": "Amendment of definition of ‘capital asset’: • In order to bring clarity on the chargeability of income arising out of transfer of capital asset being securities held by an investment fund as referred to in section 115UB of the Act, the definition of capital asset is proposed to be amended.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "8",
+      "page_number": 55,
+      "paragraph_text": "Rationalization of transfer pricing provisions for carrying out multi-year arm’s length price determination • It is proposed to provide that the transfer pricing provisions for arm’s length price determination in relation to similar transactions shall now be applicable for a period of 3 years.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "9",
+      "page_number": 56,
+      "paragraph_text": "Exemption from prosecution for delayed payment of TCS: • It is proposed to provide for exemption from prosecution to a person who has failed to pay tax collected at source (TCS) to the credit of the Central Government, if such payment is made at any time on or before the time prescribed for filing the quarterly TCS statement.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "10",
+      "page_number": 56,
+      "paragraph_text": "Amendment of definition of ‘capital asset’: • In order to bring clarity on the chargeability of income arising out of transfer of capital asset being securities held by an investment fund as referred to in section 115UB of the Act, the definition of capital asset is proposed to be amended. (vi) Employment and Investment",
+      "topic": "Social Welfare & Employment",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 56,
+      "paragraph_text": "Incentives to IFSC • It is proposed that the sunset dates related to IFSC units for exemptions, deductions and relocation in various sections shall be extended to 31st March, 2030. • It is proposed to exempt the proceeds received on life insurance policy issued by IFSC insurance intermediary office without the condition on maximum premium amount. • It is proposed to extend the exemption in section 10(4H) to capital gains for non-resident or a unit of IFSC on transfer of equity shares of a ship leasing domestic company. • It is proposed to extend the exemption in section 10(34B) to dividend paid by a ship leasing company in IFSC to a unit of IFSC engaged in ship leasing. • It is proposed that any advance or loan between two group entities, where one of the group entities is set up in IFSC for undertaking treasury activities or treasury services, shall be excluded from dividend. • It is proposed to provide a simplified safe harbor regime for investment funds managed by fund manager based in IFSC. It is further proposed to extend the relaxation of conditions for IFSC units till 31st March, 2030. • It is proposed to provide exemption to any income accruing or arising to or received by a non-resident as a result of transfer of nondeliverable forward contracts entered into with any Foreign Portfolio Investor, being a unit in an International Financial Services Centre, which fulfills prescribed conditions. • It is proposed that transfer of a share or unit or interest held by a shareholder in an original fund (being a retail scheme or exchange traded fund regulated under IFSCA Regulations 2022) in consideration for the share or unit or interest in a resultant fund in a relocation, shall not be regarded as transfer for the purpose of calculating capital gains.",
+      "topic": "Banking & Financial Sector",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 57,
+      "paragraph_text": "Extension of date of making investment by Sovereign Wealth Funds,",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-265",
+      "page_number": 57,
+      "paragraph_text": "• It is proposed that in the case of person specified under section 10(23FE) the date of making investment shall be extended from 31st day of March, 2025 to 31st day of March, 2030.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "Unnumbered-266",
+      "page_number": 57,
+      "paragraph_text": "• It is further proposed that in the case of such specified person exemption shall be available to long-term capital gains under said section, even if such capital gains are deemed as short-term capital gains under section 50AA.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 57,
+      "paragraph_text": "Scheme of presumptive taxation extended for non-resident providing services for electronics manufacturing facility: • It is proposed to provide a presumptive taxation regime for nonresidents, engaged in the business of establishing or operating electronics manufacturing facility or a connected facility for manufacturing or production of electronic goods, article or thing in India.",
+      "topic": "MSME, Industry & Commerce",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "4",
+      "page_number": 57,
+      "paragraph_text": "Extension of Tonnage Tax Scheme to Inland vessels: • It is proposed that the benefits of existing tonnage tax scheme to be extended to inland vessels registered under the Indian Vessels Act, 2021 to promote Inland Water Transportation in the country.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "5",
+      "page_number": 57,
+      "paragraph_text": "Deduction u/s 80CCD for contributions made to the NPS Vatsalya: • It is proposed to extend the tax benefits available to the National Pension Scheme (NPS) under sub-section (1B) of section 80CCD of the Income-tax Act, 1961 to the contributions made to the NPS Vatsalya accounts, as applicable. (vii) Other miscellaneous amendments",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "1",
+      "page_number": 58,
+      "paragraph_text": "Exemption from withdrawals from National Savings Scheme (NSS): • It is proposed to provide exemption to the withdrawals made from National Savings Scheme (NSS) on or after the 29th day of August, 2024, for any amount deposited under the scheme and the interest accrued thereon in respect of which a deduction has been allowed.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "2",
+      "page_number": 58,
+      "paragraph_text": "Increase in the limits on the income of the employees for the purpose of calculating perquisites: • The provisions of Section 17 are proposed to be amended so that the power to prescribe rules may be obtained to increase these limits.",
+      "topic": "Infrastructure & Energy",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "3",
+      "page_number": 58,
+      "paragraph_text": "Extension of exemption to Specified Undertaking of Unit Trust of India (SUUTI) • It is proposed to extend the exemption of SUUTI created by the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002, to 31st March, 2027.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "4",
+      "page_number": 58,
+      "paragraph_text": "Non applicability of Section 271AAB of the Act: • It is proposed that provisions of the aforesaid section shall not be applicable to a case where search has been initiated under section 132 on or after the 1st day of September, 2024.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "5",
+      "page_number": 58,
+      "paragraph_text": "Certain penalties to be imposed by the Assessing Officer: • It is proposed to amend various sections related to penalty to provide that penalties under these sections shall be levied by the Assessing Officer, subject to the provisions of the Act relating to prior approval of Joint Commissioner of Income-tax.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "6",
+      "page_number": 58,
+      "paragraph_text": "Removing date restrictions on framing the schemes in certain cases: • It is proposed that the end date prescribed for notifying faceless schemes under certain sections may be omitted so as to provide that",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "Unnumbered-267",
+      "page_number": 59,
+      "paragraph_text": "31st day of March, 2025.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": false
+    },
+    {
+      "paragraph_number": "7",
+      "page_number": 59,
+      "paragraph_text": "Extending the processing period of Application seeking immunity from penalty and prosecution: • It is proposed that Assessing Officer shall pass an order accepting or rejecting the application requesting immunity from penalty and prosecution, within a period of three months from the end of the month in which such application is received.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "8",
+      "page_number": 59,
+      "paragraph_text": "Increasing time limit available to pass order under section 115VP: • It is proposed to amend section 115VP to provide that the order, accepting or rejecting, assessee’s option to opt for tonnage tax scheme shall be passed before the expiry of three months from the end of the quarter in which such application was received.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "9",
+      "page_number": 59,
+      "paragraph_text": "Excluding the period such as court stay etc. for calculating time limit to pass an order: • It is proposed to exclude certain time period such as period of stay on proceedings by any court order, etc. from the time limit to pass an order deeming a person to be an assessee in default with respect of failure to collect TCS.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "10",
+      "page_number": 59,
+      "paragraph_text": "Time limit to impose penalties rationalized: • It is proposed that any order imposing a penalty shall not be passed after the expiry of six months from the end of the quarter in which the connected proceedings are completed, or the order of appeal is received.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "11",
+      "page_number": 60,
+      "paragraph_text": "Clarification regarding commencement date and the end date of the period stayed by the Court: • It is proposed to amend the relevant sections of the Act to clarify the commencement date and the end date of the period stayed by an order or injunction of any court.",
+      "topic": "General / Economic Overview",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "12",
+      "page_number": 60,
+      "paragraph_text": "Time limit for retention of seized books of account or other documents rationalized: • It is proposed make amendments to provide that retention of seized books of account or other documents shall be one month from the end of the quarter in which the assessment or reassessment or recomputation order has been made.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "13",
+      "page_number": 60,
+      "paragraph_text": "Rationalisation of provisions related to carry forward of losses in case of amalgamation • It is proposed to amend section 72A and section 72AA of the Act to provide that any loss forming part of the accumulated loss of the predecessor entity, shall be carried forward for not more than eight assessment years immediately succeeding the assessment year for which such loss was first computed for original predecessor entity.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    },
+    {
+      "paragraph_number": "14",
+      "page_number": 60,
+      "paragraph_text": "Amendments proposed in provisions of Block assessment for search and requisition cases under Chapter XIV-B • It is proposed to add the term “virtual digital asset” to the said definition of undisclosed income of the block period. The time-limit for completion of block assessment is proposed to be made as twelve months from end of the quarter in which the last of the authorisations for search or requisition has been executed.",
+      "topic": "Taxation & Customs",
+      "exact_figures": [],
+      "is_explicitly_numbered": true
+    }
+  ]
+}
