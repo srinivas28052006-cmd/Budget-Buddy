@@ -83,6 +83,11 @@ def is_calculation_request(question: str) -> bool:
     return bool(_CALCULATION_RE.search(question))
 
 
+def is_greeting(question: str) -> bool:
+    """Detect pure greetings / conversational small-talk."""
+    return bool(_GREETING_RE.match(question))
+
+
 def is_paragraph_lookup_question(question: str) -> bool:
     """Detect whether the user asks which paragraph mentions a figure or topic."""
     return bool(_PARA_LOOKUP_RE.search(question))

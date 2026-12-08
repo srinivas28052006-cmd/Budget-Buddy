@@ -32,6 +32,7 @@ from backend.pdf_processor import (
 from backend.search_engine import SemanticSearchEngine
 from backend.verification import (
     detect_budget_year_in_question,
+    is_greeting,
     verify_retrieval_evidence,
 )
 from config import Config
@@ -390,7 +391,12 @@ def create_app(test_config: Optional[Dict[str, Any]] = None) -> Flask:
         uploaded_years = [s["budget_year"] for s in speeches]
 
         candidates = []
-        if uploaded_years and not (selected_year and detected_year and selected_year != detected_year):
+        if (
+            uploaded_years
+            and not is_greeting(question)
+            and not (unsupported_year and not detected_year and not selected_year)
+            and not (selected_year and detected_year and selected_year != detected_year)
+        ):
             if not effective_search_year or effective_search_year in uploaded_years:
                 candidates = search_engine.search(
                     query=question,

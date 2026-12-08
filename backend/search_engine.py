@@ -93,16 +93,32 @@ class SemanticSearchEngine:
         self._lock = threading.Lock()
 
     def _get_model(self):
-        """Lazy-load SentenceTransformer model once."""
+        """Lazy-load lightweight FastEmbed ONNX model (or SentenceTransformer fallback) once."""
         if self._model is None:
-            from sentence_transformers import SentenceTransformer
+            try:
+                from fastembed import TextEmbedding
 
-            self._model = SentenceTransformer(self.model_name)
+                fe_name = (
+                    f"sentence-transformers/{self.model_name}"
+                    if "/" not in self.model_name
+                    else self.model_name
+                )
+                self._model = ("fastembed", TextEmbedding(model_name=fe_name, threads=1))
+            except ImportError:
+                from sentence_transformers import SentenceTransformer
+
+                self._model = ("st", SentenceTransformer(self.model_name))
         return self._model
 
     def encode_texts(self, texts: List[str]) -> np.ndarray:
         """Encode texts into L2-normalized float32 embeddings."""
-        model = self._get_model()
+        kind, model = self._get_model()
+        if kind == "fastembed":
+            vectors = np.asarray(list(model.embed(texts, batch_size=32)), dtype="float32")
+            norms = np.linalg.norm(vectors, axis=1, keepdims=True)
+            vectors = vectors / np.maximum(norms, 1e-12)
+            return vectors
+
         vectors = model.encode(
             texts,
             batch_size=32,
