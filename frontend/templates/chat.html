@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}AI Chat Assistant – BudgetBuddy{% endblock %}
+{% block page_title %}AI Chat Assistant{% endblock %}
+
+{% block content %}
+<div class="chat-layout">
+    <section class="chat-panel" aria-label="Budget speech Q&A">
+        <div class="chat-toolbar">
+            <div>
+                <strong style="color:var(--navy-900);">Official Speech Q&amp;A</strong>
+                <div class="text-muted text-sm">Answers are strictly derived from retrieved budget paragraphs</div>
+            </div>
+            <div class="flex-row">
+                <label for="chatYearSelect" class="text-sm" style="font-weight:600; color:var(--navy-900);">Budget Year:</label>
+                <select id="chatYearSelect" class="form-select" style="width:auto; min-width:140px;">
+                    <option value="All Years" selected>All Years</option>
+                    {% for yr in supported_years %}
+                    <option value="{{ yr }}">{{ yr }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+            <div class="chat-msg assistant">
+                <div class="flex-row" style="font-size:0.75rem; color:var(--text-muted);">
+                    <strong>BudgetBuddy</strong>
+                    <span class="badge badge-sky">Ready</span>
+                </div>
+                <div class="msg-bubble">Ask any question about India's Union Budget speeches (2022–23 to 2026–27). Every answer will cite the exact original speech paragraph, budget year, paragraph number, and PDF page number. If a fact is absent from the uploaded speeches, BudgetBuddy will state: "Not mentioned in the budget speeches."</div>
+            </div>
+        </div>
+
+        <form id="chatForm" class="chat-input-bar">
+            <input
+                id="chatInput"
+                type="text"
+                class="form-control"
+                placeholder="Ask a budget question (e.g., How much was allocated for railways in 2025-26?)"
+                required
+                autocomplete="off"
+            >
+            <button id="chatSendBtn" type="submit" class="btn btn-primary">Ask</button>
+        </form>
+    </section>
+
+    <aside class="card">
+        <h3 class="card-title mb-1">Test &amp; Sample Queries</h3>
+        <p class="card-subtitle mb-2">Click to run against indexed speeches</p>
+
+        <button type="button" class="sample-question-btn" data-question="How much was allocated for railways in 2025-26?">
+            How much was allocated for railways in 2025–26?
+        </button>
+        <button type="button" class="sample-question-btn" data-question="What was the fiscal deficit target in 2024-25?">
+            What was the fiscal deficit target in 2024–25?
+        </button>
+        <button type="button" class="sample-question-btn" data-question="What did the government mention about education in 2023-24?">
+            What did the government mention about education in 2023–24?
+        </button>
+        <button type="button" class="sample-question-btn" data-question="What were the major announcements regarding agriculture?">
+            What were the major announcements regarding agriculture?
+        </button>
+        <button type="button" class="sample-question-btn" data-question="What was mentioned about infrastructure in 2022-23?">
+            What was mentioned about infrastructure in 2022–23?
+        </button>
+
+        <hr style="border:none; border-top:1px solid var(--border); margin:14px 0;">
+
+        <div class="text-sm text-muted">
+            <strong style="color:var(--navy-900); display:block; margin-bottom:6px;">Evidence Policy</strong>
+            • No external web sources<br>
+            • No cross-year figure mixing<br>
+            • No calculated totals or growth rates<br>
+            • Exact verbatim quotations attached
+        </div>
+    </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+{% endblock %}

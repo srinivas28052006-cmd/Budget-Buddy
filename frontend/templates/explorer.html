@@ -1,0 +1,194 @@
+{% extends "base.html" %}
+{% block title %}Budget Explorer – BudgetBuddy{% endblock %}
+{% block page_title %}Budget Explorer{% endblock %}
+
+{% block content %}
+<div class="card mb-3">
+    <div class="card-header">
+        <div>
+            <h3 class="card-title">Search &amp; Browse Speech Paragraphs</h3>
+            <p class="card-subtitle">Filter by budget year, topic, or exact phrase and open original PDF pages</p>
+        </div>
+    </div>
+
+    <form id="explorerFilterForm" class="grid-3" style="align-items:end;">
+        <div class="form-group" style="margin-bottom:0;">
+            <label for="expYear" class="form-label">Budget Year</label>
+            <select id="expYear" class="form-select">
+                <option value="All Years">All Uploaded Years</option>
+                {% for yr in supported_years %}
+                <option value="{{ yr }}">{{ yr }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group" style="margin-bottom:0;">
+            <label for="expTopic" class="form-label">Topic</label>
+            <select id="expTopic" class="form-select">
+                <option value="All">All Topics</option>
+            </select>
+        </div>
+
+        <div class="form-group" style="margin-bottom:0;">
+            <label for="expQuery" class="form-label">Keyword or Paragraph Number</label>
+            <div class="flex-row" style="flex-wrap:nowrap;">
+                <input id="expQuery" type="text" class="form-control" placeholder="e.g. railways, 2,62,200, or para 14">
+                <button type="submit" class="btn btn-primary">Search</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="flex-between mb-2">
+    <div id="explorerCount" class="text-sm text-muted">Loading paragraphs...</div>
+    <div id="explorerPdfLinks" class="flex-row"></div>
+</div>
+
+<div id="explorerResults"></div>
+
+<div id="explorerPagination" class="flex-between mt-2" style="display:none;">
+    <button id="expPrevBtn" type="button" class="btn btn-outline btn-sm">Previous</button>
+    <span id="expPageInfo" class="text-sm text-muted"></span>
+    <button id="expNextBtn" type="button" class="btn btn-outline btn-sm">Next</button>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+    const yearEl = document.getElementById("expYear");
+    const topicEl = document.getElementById("expTopic");
+    const queryEl = document.getElementById("expQuery");
+    const formEl = document.getElementById("explorerFilterForm");
+    const resultsEl = document.getElementById("explorerResults");
+    const countEl = document.getElementById("explorerCount");
+    const pdfLinksEl = document.getElementById("explorerPdfLinks");
+    const paginationEl = document.getElementById("explorerPagination");
+    const prevBtn = document.getElementById("expPrevBtn");
+    const nextBtn = document.getElementById("expNextBtn");
+    const pageInfo = document.getElementById("expPageInfo");
+
+    const { escapeHtml } = window.BudgetBuddy;
+    let offset = 0;
+    const limit = 25;
+    let total = 0;
+
+    async function loadSpeechesBar() {
+        try {
+            const res = await fetch("/api/speeches");
+            if (!res.ok) return;
+            const data = await res.json();
+            const processed = (data.speeches || []).filter((s) => s.processing_status === "Processed");
+            pdfLinksEl.innerHTML = processed
+                .map((s) => `<a href="/api/speeches/${encodeURIComponent(s.speech_id)}/pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">PDF ${escapeHtml(s.budget_year)}</a>`)
+                .join("");
+        } catch (e) {}
+    }
+
+    async function fetchParagraphs() {
+        const params = new URLSearchParams({
+            budget_year: yearEl.value,
+            topic: topicEl.value,
+            q: queryEl.value.trim(),
+            limit: String(limit),
+            offset: String(offset),
+        });
+
+        try {
+            const res = await fetch(`/api/explorer/paragraphs?${params.toString()}`);
+            const data = await res.json();
+            total = data.total || 0;
+
+            // Populate topic dropdown preserving current choice
+            const currentTopic = topicEl.value;
+            const topicOpts = ['<option value="All">All Topics</option>'];
+            (data.topics || []).forEach((t) => {
+                topicOpts.push(`<option value="${escapeHtml(t.topic)}">${escapeHtml(t.topic)} (${t.count})</option>`);
+            });
+            topicEl.innerHTML = topicOpts.join("");
+            if ([...topicEl.options].some((o) => o.value === currentTopic)) {
+                topicEl.value = currentTopic;
+            }
+
+            countEl.textContent = `Showing ${data.paragraphs.length} of ${total} matching paragraph(s)`;
+
+            if (!data.paragraphs || data.paragraphs.length === 0) {
+                resultsEl.innerHTML = `
+                    <div class="card text-muted">
+                        No matching paragraphs found in processed speeches. Upload official Budget PDFs in
+                        <a href="/documents">Document Management</a> or broaden your filter criteria.
+                    </div>
+                `;
+                paginationEl.style.display = "none";
+                return;
+            }
+
+            resultsEl.innerHTML = data.paragraphs
+                .map((p) => {
+                    const pdfUrl = `/api/speeches/${encodeURIComponent(p.speech_id)}/pdf#page=${encodeURIComponent(p.page_number)}`;
+                    return `
+                        <article class="paragraph-card">
+                            <div class="paragraph-card-header">
+                                <div class="flex-row">
+                                    <span class="badge badge-navy">Budget ${escapeHtml(p.budget_year)}</span>
+                                    <span class="badge badge-sky">Paragraph ${escapeHtml(p.paragraph_number)}</span>
+                                    <span class="badge badge-muted">Page ${escapeHtml(p.page_number)}</span>
+                                    <span class="badge badge-muted">${escapeHtml(p.topic)}</span>
+                                </div>
+                                <a href="${pdfUrl}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                                    Open Source PDF (Page ${escapeHtml(p.page_number)})
+                                </a>
+                            </div>
+                            <p class="paragraph-card-body">"${escapeHtml(p.paragraph_text)}"</p>
+                        </article>
+                    `;
+                })
+                .join("");
+
+            if (total > limit) {
+                paginationEl.style.display = "flex";
+                const currentPage = Math.floor(offset / limit) + 1;
+                const totalPages = Math.ceil(total / limit);
+                pageInfo.textContent = `Page ${currentPage} of ${totalPages}`;
+                prevBtn.disabled = offset === 0;
+                nextBtn.disabled = offset + limit >= total;
+            } else {
+                paginationEl.style.display = "none";
+            }
+        } catch (err) {
+            resultsEl.innerHTML = `<div class="alert alert-danger">Failed to load budget paragraphs.</div>`;
+        }
+    }
+
+    formEl.addEventListener("submit", (e) => {
+        e.preventDefault();
+        offset = 0;
+        fetchParagraphs();
+    });
+    yearEl.addEventListener("change", () => {
+        offset = 0;
+        topicEl.value = "All";
+        fetchParagraphs();
+    });
+    topicEl.addEventListener("change", () => {
+        offset = 0;
+        fetchParagraphs();
+    });
+    prevBtn.addEventListener("click", () => {
+        offset = Math.max(0, offset - limit);
+        fetchParagraphs();
+    });
+    nextBtn.addEventListener("click", () => {
+        if (offset + limit < total) {
+            offset += limit;
+            fetchParagraphs();
+        }
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+        loadSpeechesBar();
+        fetchParagraphs();
+    });
+})();
+</script>
+{% endblock %}

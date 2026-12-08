@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% block title %}Chat History – BudgetBuddy{% endblock %}
+{% block page_title %}Chat History{% endblock %}
+
+{% block content %}
+<div class="card mb-3">
+    <div class="flex-between">
+        <div>
+            <h3 class="card-title">Saved Questions &amp; Cited Answers</h3>
+            <p class="card-subtitle">Revisit past research queries and inspect stored source paragraph references</p>
+        </div>
+        <button id="clearHistoryBtn" type="button" class="btn btn-danger-outline btn-sm">Clear All History</button>
+    </div>
+</div>
+
+<div id="historyAlert" style="display:none;"></div>
+<div id="historyContainer"></div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+    const container = document.getElementById("historyContainer");
+    const clearBtn = document.getElementById("clearHistoryBtn");
+    const alertEl = document.getElementById("historyAlert");
+    const { escapeHtml, formatDate, refreshGlobalStatus } = window.BudgetBuddy;
+
+    function showAlert(msg, kind) {
+        alertEl.className = `alert alert-${kind}`;
+        alertEl.textContent = msg;
+        alertEl.style.display = "block";
+    }
+
+    async function loadHistory() {
+        try {
+            const res = await fetch("/api/history");
+            const data = await res.json();
+            const items = data.history || [];
+
+            if (items.length === 0) {
+                container.innerHTML = `
+                    <div class="card text-muted">
+                        No chat history recorded yet. Ask a question in the
+                        <a href="/chat">AI Chat Assistant</a> to create an audited record.
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = items
+                .map((item) => {
+                    const sourcesHtml = (item.sources || [])
+                        .map((s) => `
+                            <div class="citation-card mt-1">
+                                <div class="citation-meta">
+                                    <div class="citation-tags">
+                                        <span class="badge badge-navy">Budget ${escapeHtml(s.budget_year)}</span>
+                                        <span class="badge badge-muted">Paragraph ${escapeHtml(s.paragraph_number)}</span>
+                                        <span class="badge badge-muted">Page ${escapeHtml(s.page_number)}</span>
+                                        <span class="badge badge-muted">${escapeHtml(s.topic)}</span>
+                                    </div>
+                                    <a href="/api/speeches/${encodeURIComponent(s.speech_id)}/pdf#page=${encodeURIComponent(s.page_number)}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                                        Open PDF p.${escapeHtml(s.page_number)}
+                                    </a>
+                                </div>
+                                <blockquote class="citation-quote">"${escapeHtml(s.quoted_text)}"</blockquote>
+                            </div>
+                        `)
+                        .join("");
+
+                    return `
+                        <article class="card mb-2">
+                            <div class="flex-between mb-1">
+                                <div class="flex-row">
+                                    <span class="badge badge-sky">Scope: ${escapeHtml(item.budget_year || "All Years")}</span>
+                                    <span class="text-sm text-muted">${escapeHtml(formatDate(item.created_at))}</span>
+                                </div>
+                                <div class="flex-row">
+                                    <a href="/chat?q=${encodeURIComponent(item.user_question)}" class="btn btn-outline btn-sm">Revisit in Chat</a>
+                                    <button type="button" class="btn btn-danger-outline btn-sm delete-hist-btn" data-id="${item.query_id}">Delete</button>
+                                </div>
+                            </div>
+                            <h4 style="margin:6px 0 8px; color:var(--navy-900);">Q: ${escapeHtml(item.user_question)}</h4>
+                            <div style="white-space:pre-line; font-size:0.92rem; color:var(--text-primary); background:var(--surface-2); padding:12px 14px; border-radius:6px; border:1px solid var(--border);">${escapeHtml(item.answer)}</div>
+                            ${sourcesHtml ? `<div class="mt-2"><strong class="text-sm" style="color:var(--navy-900);">Stored Source References (${item.sources.length})</strong>${sourcesHtml}</div>` : ""}
+                        </article>
+                    `;
+                })
+                .join("");
+
+            document.querySelectorAll(".delete-hist-btn").forEach((btn) => {
+                btn.addEventListener("click", async () => {
+                    const id = btn.getAttribute("data-id");
+                    const delRes = await fetch(`/api/history/${encodeURIComponent(id)}`, { method: "DELETE" });
+                    if (delRes.ok) {
+                        loadHistory();
+                        refreshGlobalStatus();
+                    }
+                });
+            });
+        } catch (err) {
+            container.innerHTML = `<div class="alert alert-danger">Failed to load chat history.</div>`;
+        }
+    }
+
+    clearBtn.addEventListener("click", async () => {
+        if (!confirm("Clear all saved chat history and source citations?")) return;
+        const res = await fetch("/api/history", { method: "DELETE" });
+        const data = await res.json();
+        showAlert(data.message || "History cleared.", "info");
+        loadHistory();
+        refreshGlobalStatus();
+    });
+
+    document.addEventListener("DOMContentLoaded", loadHistory);
+})();
+</script>
+{% endblock %}

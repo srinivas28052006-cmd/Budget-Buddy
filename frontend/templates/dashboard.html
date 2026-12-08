@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block title %}Dashboard – BudgetBuddy{% endblock %}
+{% block page_title %}Research Dashboard{% endblock %}
+
+{% block head_extra %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+{% endblock %}
+
+{% block content %}
+<div class="alert alert-info flex-between">
+    <span>All metrics and charts below are computed live from your actual SQLite database records.</span>
+    <a href="/documents" class="btn btn-primary btn-sm">Manage Budget PDFs</a>
+</div>
+
+<div class="grid-4 mb-3">
+    <div class="kpi-card">
+        <div class="kpi-label">Uploaded Speeches</div>
+        <div class="kpi-value" id="kpiSpeeches">0 / 5</div>
+        <div class="kpi-note">Processed official PDFs</div>
+    </div>
+    <div class="kpi-card accent">
+        <div class="kpi-label">Indexed Paragraphs</div>
+        <div class="kpi-value" id="kpiParagraphs">0</div>
+        <div class="kpi-note">Stored in SQLite &amp; FAISS</div>
+    </div>
+    <div class="kpi-card">
+        <div class="kpi-label">Supported Topics</div>
+        <div class="kpi-value" id="kpiTopics">0</div>
+        <div class="kpi-note">Distinct indexed topics</div>
+    </div>
+    <div class="kpi-card accent">
+        <div class="kpi-label">Questions Asked</div>
+        <div class="kpi-value" id="kpiQuestions">0</div>
+        <div class="kpi-note">Saved in chat history</div>
+    </div>
+</div>
+
+<div class="grid-2 mb-3">
+    <div class="card tilt-3d">
+        <div class="card-header">
+            <div>
+                <h3 class="card-title">Paragraphs Indexed per Budget Year</h3>
+                <p class="card-subtitle">Coverage across 2022–23 to 2026–27</p>
+            </div>
+        </div>
+        <div class="chart-box">
+            <canvas id="yearCoverageChart"></canvas>
+        </div>
+    </div>
+
+    <div class="card tilt-3d">
+        <div class="card-header">
+            <div>
+                <h3 class="card-title">Topic Distribution</h3>
+                <p class="card-subtitle">Top categories extracted from uploaded speeches</p>
+            </div>
+        </div>
+        <div class="chart-box">
+            <canvas id="topicDistributionChart"></canvas>
+            <div id="topicChartEmpty" class="text-muted text-sm" style="display:none; padding-top:110px; text-align:center;">
+                No indexed paragraphs yet. Upload official Budget Speech PDFs to populate topic analytics.
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <div>
+            <h3 class="card-title">Five-Year Budget Speech Coverage</h3>
+            <p class="card-subtitle">Official Union Budget documents tracked in SQLite</p>
+        </div>
+    </div>
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Budget Year</th>
+                    <th>Document Title</th>
+                    <th>Source PDF</th>
+                    <th>Pages</th>
+                    <th>Paragraphs</th>
+                    <th>Status</th>
+                    <th>Upload Date</th>
+                </tr>
+            </thead>
+            <tbody id="coverageTableBody">
+                <tr><td colspan="7" class="text-muted">Loading database records...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

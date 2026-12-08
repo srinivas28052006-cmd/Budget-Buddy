@@ -1,0 +1,306 @@
+{% extends "base.html" %}
+{% block title %}Document Management – BudgetBuddy{% endblock %}
+{% block page_title %}Document Management{% endblock %}
+
+{% block content %}
+<div class="grid-2 mb-3">
+    <div class="card">
+        <div class="card-header">
+            <div>
+                <h3 class="card-title">Upload Official Budget Speech PDF</h3>
+                <p class="card-subtitle">Extracts paragraphs via PyMuPDF, saves to SQLite, and rebuilds the FAISS index</p>
+            </div>
+        </div>
+
+        <div id="uploadAlert" style="display:none;"></div>
+
+        <form id="uploadForm">
+            <div class="form-group">
+                <label for="docYear" class="form-label">Financial Year</label>
+                <select id="docYear" name="budget_year" class="form-select" required>
+                    <option value="">Select Budget Year...</option>
+                    {% for yr in supported_years %}
+                    <option value="{{ yr }}">{{ yr }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="docTitle" class="form-label">Speech Title (Optional)</label>
+                <input id="docTitle" name="speech_title" type="text" class="form-control" placeholder="e.g. Union Budget 2025–26 Speech">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Official Budget Speech PDF</label>
+                <div id="dropzone" class="dropzone">
+                    <input id="docFile" name="pdf_file" type="file" accept=".pdf,application/pdf" style="display:none;" required>
+                    <div id="dropzoneLabel">
+                        <strong style="color:var(--navy-900);">Click to choose a PDF</strong> or drag and drop here
+                        <div class="text-muted text-sm mt-1">Only text-based .pdf documents up to 50 MB are supported</div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="uploadSubmitBtn" type="submit" class="btn btn-primary">Upload &amp; Process PDF</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <div>
+                <h3 class="card-title">Official Dataset Template (indiabudget.gov.in)</h3>
+                <p class="card-subtitle">Loaded from <code>budgetbuddy_dataset_template.csv</code> — fetch official PDFs or export populated CSV</p>
+            </div>
+            <div class="flex-row">
+                <button id="syncAllDatasetBtn" type="button" class="btn btn-accent btn-sm">Sync All 5 Official PDFs</button>
+                <a href="/api/dataset/export.csv" class="btn btn-outline btn-sm">Export Dataset CSV</a>
+            </div>
+        </div>
+        <div class="table-responsive">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Budget Year</th>
+                        <th>Expected Filename</th>
+                        <th>Official Source</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for yr in supported_years %}
+                    {% set ref = official_refs[yr] %}
+                    <tr>
+                        <td><strong>{{ yr }}</strong></td>
+                        <td><code>{{ ref.expected_filename }}</code></td>
+                        <td><a href="{{ ref.source_url }}" target="_blank" rel="noopener">indiabudget.gov.in</a></td>
+                        <td>
+                            <button type="button" class="btn btn-outline btn-sm fetch-year-btn" data-year="{{ yr }}">Fetch &amp; Process</button>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <div>
+            <h3 class="card-title">Uploaded &amp; Processed Speeches</h3>
+            <p class="card-subtitle">Duplicate files, duplicate filenames, and already-processed years are automatically blocked</p>
+        </div>
+    </div>
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Speech ID</th>
+                    <th>Budget Year</th>
+                    <th>Title</th>
+                    <th>Source PDF</th>
+                    <th>Pages</th>
+                    <th>Paragraphs</th>
+                    <th>Status</th>
+                    <th>Uploaded</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="speechesTableBody">
+                <tr><td colspan="9" class="text-muted">Loading uploaded speeches...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+    const formEl = document.getElementById("uploadForm");
+    const fileInput = document.getElementById("docFile");
+    const dropzone = document.getElementById("dropzone");
+    const dropLabel = document.getElementById("dropzoneLabel");
+    const yearEl = document.getElementById("docYear");
+    const titleEl = document.getElementById("docTitle");
+    const submitBtn = document.getElementById("uploadSubmitBtn");
+    const alertEl = document.getElementById("uploadAlert");
+    const tbody = document.getElementById("speechesTableBody");
+
+    const { escapeHtml, formatDate, refreshGlobalStatus } = window.BudgetBuddy;
+
+    function showAlert(msg, kind) {
+        alertEl.className = `alert alert-${kind}`;
+        alertEl.textContent = msg;
+        alertEl.style.display = "block";
+    }
+
+    dropzone.addEventListener("click", () => fileInput.click());
+    dropzone.addEventListener("dragover", (e) => {
+        e.preventDefault();
+        dropzone.classList.add("dragover");
+    });
+    dropzone.addEventListener("dragleave", () => dropzone.classList.remove("dragover"));
+    dropzone.addEventListener("drop", (e) => {
+        e.preventDefault();
+        dropzone.classList.remove("dragover");
+        if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+            fileInput.files = e.dataTransfer.files;
+            dropLabel.innerHTML = `<strong>Selected:</strong> ${escapeHtml(fileInput.files[0].name)}`;
+        }
+    });
+    fileInput.addEventListener("change", () => {
+        if (fileInput.files && fileInput.files.length > 0) {
+            dropLabel.innerHTML = `<strong>Selected:</strong> ${escapeHtml(fileInput.files[0].name)}`;
+        }
+    });
+
+    async function loadSpeeches() {
+        try {
+            const res = await fetch("/api/speeches");
+            const data = await res.json();
+            const speeches = data.speeches || [];
+            if (speeches.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="9" class="text-muted">No budget speech PDFs uploaded yet.</td></tr>`;
+                return;
+            }
+            tbody.innerHTML = speeches
+                .map((s) => {
+                    const badge =
+                        s.processing_status === "Processed"
+                            ? '<span class="badge badge-success">Processed</span>'
+                            : s.processing_status === "Failed"
+                            ? '<span class="badge badge-danger">Failed</span>'
+                            : '<span class="badge badge-warning">Processing</span>';
+                    const pdfLink =
+                        s.processing_status === "Processed"
+                            ? `<a href="/api/speeches/${encodeURIComponent(s.speech_id)}/pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View PDF</a>`
+                            : "";
+                    return `
+                        <tr>
+                            <td><code>${escapeHtml(s.speech_id)}</code></td>
+                            <td><strong>${escapeHtml(s.budget_year)}</strong></td>
+                            <td>${escapeHtml(s.speech_title)}</td>
+                            <td><code>${escapeHtml(s.source_pdf)}</code></td>
+                            <td>${s.total_pages || 0}</td>
+                            <td><strong>${s.paragraph_count || 0}</strong></td>
+                            <td>${badge}</td>
+                            <td class="text-sm text-muted">${escapeHtml(formatDate(s.upload_date))}</td>
+                            <td>
+                                <div class="flex-row">
+                                    ${pdfLink}
+                                    <button type="button" class="btn btn-danger-outline btn-sm delete-speech-btn" data-id="${escapeHtml(s.speech_id)}">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                    `;
+                })
+                .join("");
+
+            document.querySelectorAll(".delete-speech-btn").forEach((btn) => {
+                btn.addEventListener("click", async () => {
+                    const id = btn.getAttribute("data-id");
+                    if (!confirm(`Delete speech ${id} and remove its indexed paragraphs?`)) return;
+                    const delRes = await fetch(`/api/speeches/${encodeURIComponent(id)}`, { method: "DELETE" });
+                    const delData = await delRes.json();
+                    showAlert(delData.message || delData.error, delRes.ok ? "info" : "danger");
+                    loadSpeeches();
+                    refreshGlobalStatus();
+                });
+            });
+        } catch (err) {
+            tbody.innerHTML = `<tr><td colspan="9" class="text-muted">Error loading speeches.</td></tr>`;
+        }
+    }
+
+    formEl.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        if (!fileInput.files || fileInput.files.length === 0) {
+            showAlert("Please select a PDF file to upload.", "warning");
+            return;
+        }
+        const fd = new FormData();
+        fd.append("budget_year", yearEl.value);
+        fd.append("speech_title", titleEl.value.trim());
+        fd.append("pdf_file", fileInput.files[0]);
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Processing PDF & Indexing...";
+        showAlert("Extracting text, preserving paragraph numbers, and building FAISS embeddings...", "info");
+
+        try {
+            const res = await fetch("/api/speeches/upload", {
+                method: "POST",
+                body: fd,
+            });
+            const data = await res.json();
+            if (res.ok) {
+                showAlert(
+                    `${data.message} Extracted ${data.extracted_paragraphs} paragraph(s). Total indexed: ${data.total_indexed_paragraphs}.`,
+                    "success"
+                );
+                formEl.reset();
+                dropLabel.innerHTML = `<strong style="color:var(--navy-900);">Click to choose a PDF</strong> or drag and drop here`;
+            } else {
+                showAlert(data.error || "Failed to process PDF.", res.status === 409 ? "warning" : "danger");
+            }
+            loadSpeeches();
+            refreshGlobalStatus();
+        } catch (err) {
+            showAlert("Network error during upload.", "danger");
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Upload & Process PDF";
+        }
+    });
+
+    const syncAllBtn = document.getElementById("syncAllDatasetBtn");
+    if (syncAllBtn) {
+        syncAllBtn.addEventListener("click", async () => {
+            syncAllBtn.disabled = true;
+            syncAllBtn.textContent = "Syncing Official PDFs...";
+            showAlert("Downloading and indexing official Union Budget PDFs from dataset URLs...", "info");
+            try {
+                const res = await fetch("/api/speeches/sync-dataset", { method: "POST" });
+                const data = await res.json();
+                if (res.ok) {
+                    showAlert(`${data.message} Total indexed paragraphs: ${data.total_indexed_paragraphs}.`, "success");
+                } else {
+                    showAlert(data.error || "Sync failed.", "danger");
+                }
+                loadSpeeches();
+                refreshGlobalStatus();
+            } catch (err) {
+                showAlert("Network error while syncing official PDFs.", "danger");
+            } finally {
+                syncAllBtn.disabled = false;
+                syncAllBtn.textContent = "Sync All 5 Official PDFs";
+            }
+        });
+    }
+
+    document.querySelectorAll(".fetch-year-btn").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+            const yr = btn.getAttribute("data-year");
+            btn.disabled = true;
+            btn.textContent = "Fetching...";
+            showAlert(`Downloading and processing official PDF for ${yr}...`, "info");
+            try {
+                const res = await fetch(`/api/speeches/fetch/${encodeURIComponent(yr)}`, { method: "POST" });
+                const data = await res.json();
+                showAlert(data.message || data.error, res.ok ? "success" : "danger");
+                loadSpeeches();
+                refreshGlobalStatus();
+            } catch (err) {
+                showAlert(`Network error fetching ${yr}.`, "danger");
+            } finally {
+                btn.disabled = false;
+                btn.textContent = "Fetch & Process";
+            }
+        });
+    });
+
+    document.addEventListener("DOMContentLoaded", loadSpeeches);
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+
+# Local SQLite database & generated artifacts
+instance/
+dataset/embeddings/
+dataset/processed/
+dataset/raw_pdfs/*.pdf
